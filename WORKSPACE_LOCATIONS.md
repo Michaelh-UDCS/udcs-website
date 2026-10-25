@@ -61,3 +61,15 @@ This document details the exact file locations, file names, Git repository confi
 | **`src/seo.ts`** | `C:\Users\micha\Desktop\UDCS Website\src\seo.ts` | Meta tags, schema generators, route SEO |
 | **`public/robots.txt`** | `C:\Users\micha\Desktop\UDCS Website\public\robots.txt` | Crawler instructions and sitemap link |
 | **`public/sitemap.xml`** | `C:\Users\micha\Desktop\UDCS Website\public\sitemap.xml` | Search engine indexing sitemap |
+
+---
+
+## 🏛️ 5. Official Corporate Registrations & Identifiers
+
+| Entity / Platform | Identifier / Registration | Description |
+| :--- | :--- | :--- |
+| **Dun & Bradstreet (D&B)** | D-U-N-S **`13-750-4880`** (`137504880`) | Master corporate identity & SAM.gov contracting lookup |
+| **Google Maps / GBP** | CID **`105280992748935528`** (`/g/11zymqgrl6`) | Google Business Profile 20-city service area listing |
+| **Bing Places for Business** | Business ID **`5f68fa22-7fda-4f1a-ac6a-549467afef2e`** | Bing Maps & Microsoft Copilot entity listing |
+| **Apple Business** | Organization ID **`873181909138`** | Verified Brand Profile & Apple Branded Mail identity |
+| **Google Analytics (GA4)** | Measurement ID **`G-DNXEY3KTKZ`** | Stream ID `15675001369`, Property `546753220` |

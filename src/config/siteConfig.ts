@@ -109,8 +109,21 @@ export const siteConfig: SiteConfig = {
     "Angleton",
     "Clute",
     "Richwood",
+    "Brazoria",
+    "West Columbia",
+    "Sweeny",
+    "Surfside Beach",
+    "Danbury",
     "Pearland",
     "Alvin",
+    "Manvel",
+    "Friendswood",
+    "League City",
+    "Webster",
+    "Texas City",
+    "Bay City",
+    "Sugar Land",
+    "Missouri City",
     "Brazoria County",
     "Greater Houston",
   ],
@@ -151,7 +164,7 @@ export const siteConfig: SiteConfig = {
   // Freshness SoT — mirror in index.html JSON-LD + sitemap lastmod.
   copyrightYear: 2026,
   publishedAt: "2026-08-05",
-  updatedAt: "2026-09-22",
+  updatedAt: "2026-10-24",
 };
 
 /** Human-readable "Updated …" for crawlable footer copy (UTC calendar date). */

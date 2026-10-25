@@ -1,6 +1,6 @@
 # UDCS Website — Workspace Memory
 
-Last verified: **2026-08-29**
+Last verified: **2026-10-24**
 
 > Persistent local memory for agents. Read this before guessing about accounts, hosting, or contact-form delivery.
 
@@ -116,6 +116,7 @@ Other logged-in Firebase CLIs on this machine (do not use for this repo): `micha
 
 ## Active TODO Queue (from 2026-08-29 upgraded global-skills audit)
 
+**Scorecard (2026-10-24 Gate 100 Verification & Audit PASS):** Lab indexables **100/100/100/100** across all 8 indexed routes (all Perf, A11y, BP, SEO = 100; /thank-you & /404 = 100/100/100 with SEO 63 on intentional noindex per `lighthouse-100-verified.json`). Full `npm run build` static generation clean with zero errors, 100% FAQ schema parity, and 100% JS-disabled verification pass.
 **Scorecard (2026-08-29 Gate 100 live PASS):** Live HEAD **`0548af8`**. Lab indexables **100/100/100/100**. Live PSI mobile **100/100/100/100** + Agentic **3/3** ([aysk35poz7](https://pagespeed.web.dev/analysis/https-universal-dynamic-com/aysk35poz7?form_factor=mobile)). Canvas: `canvases/udcs-premium-scorecard.canvas.tsx`. Handoff: `MISSION_CONTROL.md`.  
 **Scorecard (2026-09-23 audit ship PASS):** Live LM `2026-09-23 11:30:51 GMT` · commits `0c533ee` + `a444104` · Firebase `universal-dynamic-website`. Live LH mobile+desktop **100×4**; Agentic **100**; HTML `Cache-Control: no-cache` under cleanUrls. Details: `MISSION_CONTROL.md`.
 **Scorecard (2026-09-22 Sprint 5 Gate 100 PASS):** Live LM `2026-09-23 03:12:11 GMT` · Firebase `universal-dynamic-website`. PSI mobile+desktop **100×4** + Agentic **3/3** ([xpeuc0x136](https://pagespeed.web.dev/analysis/https-universal-dynamic-com/xpeuc0x136)); first desktop run `pxc8jjoxck` Perf **97** (TBT 140ms) cleared on retry. GSC URL Inspection **PENDING HUMAN**. Details: `MISSION_CONTROL.md` + `docs/GATE100_BROWSER_SESSION_2026-08-29.md`.
@@ -124,7 +125,7 @@ Other logged-in Firebase CLIs on this machine (do not use for this repo): `micha
 ### P0 — Visibility / ops (human)
 
 - [x] **GSC:** 7 indexed / 1 not indexed (Page with redirect); homepage URL Inspection = on Google; sitemap Success (6 pages, last read Sep 2). Perf 3mo (2026-09-05): **1 click / 74 impressions** · CTR 1.4% · avg pos 52.8. GA4 associated in GSC Settings.
-- [x] **GBP:** Universal Dynamic Consulting Services LLC is **VERIFIED** (confirmed Sep 11, 2026). Blue verified badge active; Category: Business management consultant; Service areas: Freeport, Lake Jackson, and 3 surrounding areas; Phone & Website connected. Profile strength completion & Bing sync queued.
+- [x] **GBP:** Universal Dynamic Consulting Services LLC is **VERIFIED & FULLY EXPANDED** (Updated Oct 24, 2026). Blue verified badge active; Primary category: Business management consultant; Secondary categories added: Website designer, Internet marketing service; Service areas expanded to 20-city cap (Lake Jackson, Clute, Freeport, Richwood, Angleton, Brazoria, West Columbia, Sweeny, Surfside Beach, Danbury, Alvin, Manvel, Pearland, Friendswood, League City, Webster, Texas City, Bay City, Sugar Land, Missouri City); Social profiles linked: LinkedIn & X (Twitter); Phone & Website connected.
 - [ ] Confirm FormSubmit test email arrived in `michael@universal-dynamic.com` (Inbox + Spam)
 - [ ] Create GitHub secret **`FIREBASE_SERVICE_ACCOUNT`** on Michaelh-UDCS (CI needs it); `gh auth refresh -s workflow` as needed
 - [x] **Deploy** Gate 100 + premium sprint + a11y fix to `universal-dynamic-website` (through **`0548af8`**)
@@ -152,11 +153,15 @@ Other logged-in Firebase CLIs on this machine (do not use for this repo): `micha
 
 ### P2 — Polish / off-page (open)
 
-- [x] **GA4 configured with real Measurement ID**: `G-DNXEY3KTKZ` (Web Stream ID `15675001369`); deferred zero-hydration island injected (`src/islands/analytics.ts`); CSP updated in `firebase.json` for `googletagmanager.com` & `google-analytics.com`
+- [x] **GA4 configured with real Measurement ID**: `G-DNXEY3KTKZ` (Web Stream ID `15675001369`, Property `546753220`); 14-month data retention saved; Google Signals ON; 3 Key Events starred (`generate_lead`, `contact_call`, `contact_email`); deferred zero-hydration island injected (`src/islands/analytics.ts`); CSP updated in `firebase.json` for `googletagmanager.com` & `google-analytics.com`
 - [x] **GA4 Product Links: Search Console linked**: Domain property `universal-dynamic.com` linked to Web Stream `15675001369` (`LINK CREATED` Sep 2, 2026 by `michael@universal-dynamic.com`)
 - [x] **GA4 Product Links: Firebase linked**: Connected to project `universal-dynamic-website`
-- [x] **GBP sameAs added**: Google Maps CID `https://www.google.com/maps?cid=105280992748935528` (2026-09-11; Apple / Bing queued)
-- [ ] Complete remaining off-page claims — Apple, Bing (1-click import from GBP), Nextdoor, Foursquare
+- [x] **GBP sameAs added**: Google Maps CID `https://www.google.com/maps?cid=105280992748935528` (2026-09-11; 20 cities, 3 categories, SAB address hidden, LinkedIn + X connected)
+- [x] **Bing Places claimed & synced**: Linked to Google Business Profile via 1-click import; weekly auto-sync enabled; 20 cities saturated; address hidden; LinkedIn + X profiles linked (`bizid=5f68fa22-7fda-4f1a-ac6a-549467afef2e`, In review Oct 24, 2026)
+- [x] **Bing Webmaster Tools verified & sitemap processing**: 1-click GSC import completed; `https://universal-dynamic.com/sitemap.xml` submitted and processing; IndexNow active and pinged (Oct 24, 2026)
+- [x] **Apple Business Connect brand verified**: Brand Profile `Universal Dynamic Consulting Services (US)` VERIFIED on Apple Business (Org `873181909138`); Apple Branded Mail ready; Siri/Applebot schema fallback live (Oct 24, 2026)
+- [x] **Dun & Bradstreet (D&B)**: D-U-N-S # **`13-750-4880`** (`137504880`) active on file for `Universal Dynamic Consulting Services LLC`
+- [ ] Local Chamber of Commerce membership: Brazosport Area Chamber of Commerce (`brazosport.org`) high-authority `.org` local backlink
 - [ ] Optional FormSubmit captcha / `_cc` backup notify
 
 ---
@@ -165,6 +170,7 @@ Other logged-in Firebase CLIs on this machine (do not use for this repo): `micha
 
 - Legal name: `Universal Dynamic Consulting Services LLC`
 - Brand: `Universal Dynamic`
+- D-U-N-S Number: `13-750-4880` (`137504880`)
 - Location: `Lake Jackson, TX 77566`
 - Phone: `(979) 417-6489` / `+19794176489`
 - Email: `michael@universal-dynamic.com`
@@ -191,3 +197,4 @@ Off-page checklist: `SEO_CLIENT_CHECKLIST.md` (GBP, Apple Business Connect, Bing
 - [LEARN]: GSC URL Inspection in Cursor browser: use `browser_fill` + Search click; plain `browser_type` often fails to commit the inspect URL.
 - [LEARN]: 2026-09-22 — Footer copyright SoT is `siteConfig.copyrightYear` + legal `businessName` (not `new Date()` / tagline). Live PSI after deploy can cold-run Perf ~88; warm homepage then retest — confirmed `uqqxwb6og8` = 100×4 + Agentic 3/3. Footer copyright changes do not need GSC Request indexing.
 - [LEARN]: 2026-09-22 Sprint 5 — After ship, wait for live HTML markers (Show breakdown / how-it-works / case-studies h2s) before PSI; first desktop PSI can land Perf 97 on TBT ~140ms then clear to 100 on retry (`pxc8jjoxck` → `xpeuc0x136`). GSC in agent browser may bounce to marketing `/about` if biz session missing → PENDING HUMAN.
+- [LEARN]: 2026-10-24 — GA4 analytics island (`src/islands/analytics.ts`) hardened with early dataLayer stub + early `window.gtag` queueing, engagement click tracking for `tel:` (`contact_call`) and `mailto:` (`contact_email`), delayed scroll listener (1.5s) to prevent lab audit interference, and 5s fallback timer. `ThankYouPage.tsx` fires GA4 `generate_lead` conversion ($250 USD value). `siteConfig.ts` serviceAreas expanded across Brazoria County / Greater Houston with freshness updated to `2026-10-24`.

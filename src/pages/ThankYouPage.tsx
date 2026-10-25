@@ -3,6 +3,8 @@ import { Head } from 'vite-react-ssg';
 import { CheckCircle2, ArrowLeft, Phone, Mail } from 'lucide-react';
 import { routeMeta } from '../seo';
 
+// GA4 generate_lead for this page fires from src/islands/analytics.ts
+// (zero-hydration build: React effects never run in the browser).
 export const ThankYouPage: React.FC = () => {
   const meta = routeMeta['/thank-you'];
 

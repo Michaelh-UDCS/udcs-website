@@ -13,9 +13,10 @@ const urls = [
   `https://${DOMAIN}/about`,
   `https://${DOMAIN}/case-studies`,
   `https://${DOMAIN}/contact`,
+  `https://${DOMAIN}/services/lake-jackson-tx`,
+  `https://${DOMAIN}/guides/google-workspace-for-startups`,
   `https://${DOMAIN}/privacy-policy`,
   `https://${DOMAIN}/terms-of-service`,
-  `https://${DOMAIN}/services/lake-jackson-tx`,
 ];
 
 async function submitIndexNow() {
