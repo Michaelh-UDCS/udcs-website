@@ -13,9 +13,10 @@ export interface HeroContent {
 
 export const heroContent: HeroContent = {
   badge: "Universal Dynamic Consulting Services LLC",
-  titleMain: "100% Owned Cloud Websites",
-  titleGradient: "Zero Monthly Agency Fees",
-  titleSub: "Web design, local SEO, and Texas business setup.",
+  // Lead with craft searchers type; ownership stays the proof line under the H1.
+  titleMain: "Web Design & Local SEO",
+  titleGradient: "for Lake Jackson, TX",
+  titleSub: "100% owned cloud websites. Zero monthly agency fees.",
   description:
     "Self-hosted Google Cloud websites with local SEO for Lake Jackson, Brazoria County, and Greater Houston—plus Texas SOS filings, IRS EIN, and SAM.gov when you need them.",
   featurePills: [

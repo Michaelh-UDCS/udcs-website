@@ -49,13 +49,11 @@ export const Hero: React.FC = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 w-full max-w-md sm:max-w-none mx-auto">
             <a
               href={primaryCtaHref}
-              className="group relative w-full sm:w-auto px-10 py-4 min-h-11 border border-gold bg-gold text-charcoal-950 sm:bg-transparent sm:text-gold font-bold tracking-[0.2em] uppercase text-xs overflow-hidden transition-all duration-500 hover:text-charcoal-950 inline-flex items-center justify-center focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              className="group relative w-full sm:w-auto px-10 py-4 min-h-11 border border-gold bg-gold text-charcoal-950 font-bold tracking-[0.2em] uppercase text-xs overflow-hidden transition-all duration-500 hover:bg-gold/90 inline-flex items-center justify-center focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               <span className="relative z-10 flex items-center gap-3">
                 {primaryCtaText} <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" strokeWidth={1.5} aria-hidden="true" />
               </span>
-              {/* Slide-fill theater — desktop only; mobile is already solid gold */}
-              <div className="absolute inset-0 bg-gold transform -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out hidden sm:block" aria-hidden="true"></div>
             </a>
 
             <a

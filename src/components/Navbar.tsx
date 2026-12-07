@@ -6,7 +6,7 @@ export const Navbar: React.FC = () => {
   const { brandName, brandTagline, navLinks, ctaButtonText, ctaButtonHref } = navigationContent;
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 py-4 bg-charcoal-950/95 border-b border-gold/20 transition-colors duration-300">
+    <header className="fixed top-0 left-0 right-0 z-50 py-4 bg-charcoal-950 border-b border-gold/20 transition-colors duration-300">
       {/* CSS checkbox for mobile toggle — also lg:hidden so desktop LH/axe
           do not see a form control whose only <label> is display:none (Agentic 2/3). */}
       <input
@@ -41,7 +41,7 @@ export const Navbar: React.FC = () => {
           ))}
           <a
             href={ctaButtonHref}
-            className="px-5 py-2 bg-navy hover:bg-navy/80 text-cream border border-gold/30 rounded-none text-xs uppercase tracking-wider transition-all hover:border-gold hover:shadow-[0_0_15px_rgba(197,165,114,0.15)] font-sans focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
+            className="px-5 py-2 min-h-11 inline-flex items-center bg-gold text-charcoal-950 border border-gold rounded-none text-xs uppercase tracking-wider font-bold transition-all hover:bg-gold/90 font-sans focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
           >
             {ctaButtonText}
           </a>
@@ -72,7 +72,7 @@ export const Navbar: React.FC = () => {
           ))}
           <a
             href={ctaButtonHref}
-            className="mt-2 text-center py-3 bg-navy text-gold border border-gold/40 text-xs uppercase tracking-widest font-bold font-sans focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
+            className="mt-2 text-center py-3 min-h-11 inline-flex items-center justify-center bg-gold text-charcoal-950 border border-gold text-xs uppercase tracking-widest font-bold font-sans focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
           >
             {ctaButtonText}
           </a>
