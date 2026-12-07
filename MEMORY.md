@@ -1,4 +1,4 @@
-# UDCS Website — Workspace Memory
+﻿# UDCS Website — Workspace Memory
 
 Last verified: **2026-10-24**
 
@@ -10,7 +10,7 @@ Last verified: **2026-10-24**
 
 | Field | Value |
 | :--- | :--- |
-| Local path | `C:\Users\micha\Desktop\UDCS Website` |
+| Local path | `C:\Users\mhuerta\udcs-website` |
 | Active branch | `master` (tracks `origin/master`) |
 | Architecture | Zero-hydration SSG (`vite-react-ssg` + Tailwind v4 + vanilla JS islands) |
 | Domain | `https://universal-dynamic.com` |

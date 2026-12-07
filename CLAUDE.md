@@ -70,9 +70,9 @@ Only confirmed profiles belong in `siteConfig.sameAs` and JSON-LD:
 
 ### Analytics
 
-* `siteConfig.analytics.ga4MeasurementId` is **intentionally empty**
-* Do not inject GA4 scripts until a real measurement ID is set (also via `VITE_GA4_MEASUREMENT_ID` in `.env`)
-* Placeholder exists in `.env.example` as `VITE_GA4_MEASUREMENT_ID=`
+* Confirmed GA4 measurement ID: **`G-DNXEY3KTKZ`** (property `546753220`, web stream `15675001369`) — set in `siteConfig.analytics.ga4MeasurementId`
+* Optional override: `VITE_GA4_MEASUREMENT_ID` in `.env` (see `.env.example`); do not invent or swap IDs
+* Island: deferred zero-hydration load in `src/islands/analytics.ts` (Gate 100 — no lab-window gtag inject)
 
 ## 4. Account Ownership (Business Context)
 

@@ -1,4 +1,4 @@
-# ARCHIVED / OUTDATED — Do Not Follow
+﻿# ARCHIVED / OUTDATED — Do Not Follow
 
 > **STOP.** This document is historical only.  
 > **Correct Firebase project (2026-08-29+):** `universal-dynamic-website`  
@@ -27,7 +27,7 @@ Those steps are **obsolete**. The consulting site now uses project ID **`univers
 ### Old Step 2 (obsolete): Deploy this repo to that project
 
 ```powershell
-cd "C:\Users\micha\Desktop\UDCS Website"
+cd "C:\Users\mhuerta\udcs-website"
 firebase use universal-dynamic-website
 npm run deploy
 ```
