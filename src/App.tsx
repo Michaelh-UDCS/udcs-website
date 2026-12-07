@@ -11,6 +11,8 @@ import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsOfServicePage } from './pages/TermsOfServicePage';
 import { LakeJacksonPage } from './pages/LakeJacksonPage';
 import { GoogleWorkspaceStartupsPage } from './pages/GoogleWorkspaceStartupsPage';
+import { LocalSeoTexasSabPage } from './pages/LocalSeoTexasSabPage';
+import { ModeASsgFirebasePage } from './pages/ModeASsgFirebasePage';
 import { ThankYouPage } from './pages/ThankYouPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { Footer } from './components/Footer';
@@ -68,6 +70,14 @@ export const routes: RouteRecord[] = [
       {
         path: 'guides/google-workspace-for-startups',
         element: <GoogleWorkspaceStartupsPage />,
+      },
+      {
+        path: 'guides/local-seo-texas-service-area',
+        element: <LocalSeoTexasSabPage />,
+      },
+      {
+        path: 'guides/mode-a-ssg-firebase-hosting',
+        element: <ModeASsgFirebasePage />,
       },
       {
         path: 'thank-you',

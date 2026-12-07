@@ -64,6 +64,8 @@ export const footerContent: FooterContent = {
     { name: "Case Studies", href: "/case-studies" },
     { name: "Contact", href: "/contact" },
     { name: "Lake Jackson, TX", href: "/services/lake-jackson-tx" },
+    { name: "Local SEO guide", href: "/guides/local-seo-texas-service-area" },
+    { name: "Mode A SSG guide", href: "/guides/mode-a-ssg-firebase-hosting" },
     { name: "Privacy Policy", href: "/privacy-policy" },
     { name: "Terms of Service", href: "/terms-of-service" },
   ],

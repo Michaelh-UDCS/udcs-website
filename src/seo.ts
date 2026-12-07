@@ -61,6 +61,20 @@ export const routeMeta: Record<string, RouteMeta> = {
     canonical: 'https://universal-dynamic.com/guides/google-workspace-for-startups',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },
+  '/guides/local-seo-texas-service-area': {
+    title: 'Local SEO for Texas Service-Area Businesses | Universal Dynamic',
+    description:
+      'UDCS method for Texas SAB local SEO: hide street address, accurate service areas, one deep Lake Jackson page, and measurement that ignores national near-me vanity.',
+    canonical: 'https://universal-dynamic.com/guides/local-seo-texas-service-area',
+    robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+  },
+  '/guides/mode-a-ssg-firebase-hosting': {
+    title: 'Mode A SSG on Firebase Hosting Classic | Universal Dynamic',
+    description:
+      'Why Universal Dynamic ships zero-hydration SSG marketing sites on Firebase Hosting Classic for SEO, Core Web Vitals, security headers, and AI crawler access.',
+    canonical: 'https://universal-dynamic.com/guides/mode-a-ssg-firebase-hosting',
+    robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+  },
   '/thank-you': {
     title: 'Inquiry Received | Universal Dynamic Consulting Services LLC',
     description: 'Thank you for contacting Universal Dynamic Consulting Services LLC. We received your inquiry and will review your project details shortly.',
