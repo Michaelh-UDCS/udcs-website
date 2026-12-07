@@ -3,6 +3,8 @@
 const htmlFiles = [
   'dist/index.html',
   'dist/guides/google-workspace-for-startups.html',
+  'dist/guides/local-seo-texas-service-area.html',
+  'dist/guides/mode-a-ssg-firebase-hosting.html',
   'dist/services/lake-jackson-tx.html',
 ];
 

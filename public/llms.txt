@@ -7,6 +7,8 @@
 - [Home](https://universal-dynamic.com/): Cloud web design, local SEO, and Texas business setup with Day-1 site ownership.
 - [Lake Jackson, TX Services](https://universal-dynamic.com/services/lake-jackson-tx): Web design & local SEO for Lake Jackson / 77566, Maps visibility, and supporting Texas filings / SAM.gov.
 - [Google Workspace for Startups](https://universal-dynamic.com/guides/google-workspace-for-startups): Practical Workspace setup guide for new Texas businesses.
+- [Local SEO for Texas SABs](https://universal-dynamic.com/guides/local-seo-texas-service-area): Service-area local SEO method—hide street, accurate areas, one deep geo page.
+- [Mode A SSG + Firebase](https://universal-dynamic.com/guides/mode-a-ssg-firebase-hosting): Why UDCS ships zero-hydration SSG on Firebase Hosting Classic.
 - [About](https://universal-dynamic.com/about): Founder credentials, mission, and ownership-first consulting model.
 - [Contact](https://universal-dynamic.com/contact): Free consultation for web design, local SEO, or business setup.
 
