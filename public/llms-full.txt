@@ -1,9 +1,9 @@
 # Universal Dynamic Consulting Services LLC — Full Agent Corpus
 
-> Universal Dynamic Consulting Services LLC builds self-hosted Google Cloud websites with $0 monthly agency fees and delivers turnkey Texas business setup (Texas SOS filings, IRS EIN, SAM.gov registration) for companies in Lake Jackson, TX 77566, Brazoria County, and Greater Houston.
+> Universal Dynamic Consulting Services LLC builds owner-hosted Google Cloud websites with web design and local SEO for Lake Jackson, TX 77566 / Brazoria County / Greater Houston, and delivers turnkey Texas business setup (SOS filings, IRS EIN, SAM.gov) when needed—with $0 monthly agency fees after delivery.
 
 Domain: https://universal-dynamic.com
-Last updated: 2026-08-29
+Last updated: 2026-12-07
 
 ---
 
@@ -26,9 +26,9 @@ Last updated: 2026-08-29
 Universal Dynamic exists to close the gap between where a small business starts and where it needs to be — legally registered, federally compliant, and online with a fast, modern presence that belongs entirely to the owner.
 
 Core offers:
-1. Self-hosted Google Cloud / Firebase websites with Day-1 admin key transfer and ~$0/month base hosting for standard traffic.
+1. Web design and local SEO on self-hosted Google Cloud / Firebase sites—Day-1 admin key transfer and ~$0/month base hosting for standard traffic.
 2. Zero monthly agency fees after delivery (clients pay Google for hosting, not an agency retainer).
-3. Turnkey Texas business setup: Texas Secretary of State entity filings, IRS EIN, SAM.gov / UEI / CAGE readiness.
+3. Turnkey Texas business setup when needed: Texas Secretary of State entity filings, IRS EIN, SAM.gov / UEI / CAGE readiness.
 
 ---
 
@@ -51,9 +51,10 @@ Core offers:
 - Unique Entity ID (UEI) and CAGE code onboarding support.
 - Positions businesses for government contract eligibility.
 
-### Local Web Design & SEO (Lake Jackson / 77566)
+### Web Design & Local SEO (Lake Jackson / 77566)
 - Hyper-local service page: https://universal-dynamic.com/services/lake-jackson-tx
-- Custom self-hosted sites optimized for Lake Jackson and surrounding Brazoria County search.
+- Custom self-hosted sites with local SEO / Maps foundations for Lake Jackson (77566) and surrounding Brazoria County.
+- Guide: https://universal-dynamic.com/guides/google-workspace-for-startups
 
 ---
 
