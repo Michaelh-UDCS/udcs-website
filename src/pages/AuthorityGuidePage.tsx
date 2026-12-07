@@ -92,7 +92,12 @@ export const AuthorityGuidePage: React.FC<AuthorityGuidePageProps> = ({ path, co
       <div className="container mx-auto px-6 md:px-12 max-w-5xl">
         <BreadcrumbNav
           className="mb-10"
-          items={[{ name: 'Guides' }, { name: c.breadcrumbName }]}
+          currentHref={meta.canonical}
+          items={[
+            // No /guides index — keep label in the nav only; schema omits crumbs without href.
+            { name: 'Guides' },
+            { name: c.breadcrumbName, href: path },
+          ]}
         />
 
         <header className="text-center mb-16 md:mb-20">
