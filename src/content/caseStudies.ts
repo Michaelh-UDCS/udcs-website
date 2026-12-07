@@ -20,6 +20,10 @@ export interface CaseStudyItem {
 
 export const caseStudiesContent = {
   sectionId: "case-study",
+  /**
+   * Visual proof backlog (screenshots / permitted metrics): see
+   * docs/michael-case-study-proof-todo.md — do not invent outcomes.
+   */
   /** Homepage flagship teaser */
   homeBadge: "Proven Launch Model",
   homeHeading: "Flagship Client Launch",
