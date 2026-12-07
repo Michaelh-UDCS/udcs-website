@@ -228,9 +228,13 @@ details[open] > .faq-summary::after {
   }
   .ud-input--select {
     appearance: none;
+    padding-right: 2.25rem;
+    white-space: normal;
+    text-overflow: ellipsis;
   }
   .ud-input--area {
-    resize: none;
+    resize: vertical;
+    min-height: 6rem;
   }
 
   .ud-faq {

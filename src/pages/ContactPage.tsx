@@ -85,8 +85,8 @@ export const ContactPage: React.FC = () => {
             Contact Universal Dynamic
           </h1>
           <p className="text-cream/70 text-lg max-w-xl mx-auto font-light leading-relaxed">
-            Free consultations available for business setup, SAM.gov registration,
-            and self-hosted website projects.
+            Free consultations for web design, local SEO, and self-hosted Google Cloud
+            launches—plus Texas filings or SAM.gov when you need them.
           </p>
         </div>
 
