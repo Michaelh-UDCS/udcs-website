@@ -17,13 +17,13 @@ export const localServiceContent: LocalServiceContent = {
   ctaButtonText: "Get Started Today",
   mapHeadingPrefix: "Proudly Serving",
   mapBodyTemplate:
-    "We are a local business dedicated to helping entrepreneurs in {county} launch their businesses and dominate local search. Contact us today for a free consultation.",
+    "We are a local business dedicated to helping entrepreneurs in {county} with local SEO, self-hosted websites, and Texas business setup. Contact us today for a free consultation.",
 };
 
 export const lakeJacksonPageContent: LakeJacksonPageContent = {
-  heroHeadlineMain: "Starting a Business in",
-  heroHeadlineHighlight: "Lake Jackson?",
-  heroSubheadline: "We handle the setup & build your website.",
+  heroHeadlineMain: "Web Design & Local SEO in",
+  heroHeadlineHighlight: "Lake Jackson, TX",
+  heroSubheadline: "Self-hosted sites, local SEO, and Texas setup for 77566.",
   heroBody:
-    "Universal Dynamic Consulting Services LLC serves Lake Jackson, TX 77566 with turnkey Texas SOS filings, IRS EIN, SAM.gov registration, and self-hosted Google Cloud websites at $0 monthly agency fees. Brazoria County businesses receive Day-1 admin ownership of their cloud site with no agency lock-in.",
+    "Universal Dynamic Consulting Services LLC helps Lake Jackson and Brazoria County businesses with local SEO, self-hosted Google Cloud websites, and Texas SOS / SAM.gov setup when needed. Day-1 ownership, $0 monthly agency fees — serving 77566, Clute, Freeport, Angleton, and nearby cities.",
 };

@@ -7,7 +7,7 @@ export interface RouteMeta {
 
 export const routeMeta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Cloud Web Design & Texas Business Setup | Universal Dynamic',
+    title: 'Cloud Web Design, Local SEO & Texas Business Setup | Universal Dynamic',
     description: 'High-speed Google Cloud websites with $0 monthly fees, Texas business setup and SAM.gov, plus local SEO for Lake Jackson, Angleton, and Freeport, TX.',
     canonical: 'https://universal-dynamic.com/',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
@@ -49,8 +49,9 @@ export const routeMeta: Record<string, RouteMeta> = {
     robots: 'noindex, nofollow',
   },
   '/services/lake-jackson-tx': {
-    title: 'Business Setup & Web Design in Lake Jackson, TX | 77566',
-    description: 'Local business setup, SAM.gov registration, and custom self-hosted web design for small businesses in Lake Jackson, TX and the 77566 surrounding area.',
+    title: 'Web Design & Local SEO in Lake Jackson, TX | 77566 | Universal Dynamic',
+    description:
+      'Self-hosted websites, local SEO, and Texas business setup for Lake Jackson and Brazoria County. Day-1 ownership, $0 monthly agency fees. Serving 77566 and nearby cities.',
     canonical: 'https://universal-dynamic.com/services/lake-jackson-tx',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },

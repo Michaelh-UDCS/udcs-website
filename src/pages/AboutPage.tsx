@@ -74,6 +74,16 @@ export const AboutPage: React.FC = () => {
           <p className="text-cream/70 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
             {subhead}
           </p>
+          <p className="text-cream/60 text-base md:text-lg max-w-2xl mx-auto font-light leading-relaxed mt-4">
+            Serving Brazoria County with{' '}
+            <Link
+              to="/services/lake-jackson-tx"
+              className="text-gold hover:text-cream underline underline-offset-4 decoration-gold/40 transition-colors duration-300 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            >
+              Lake Jackson web design &amp; local SEO
+            </Link>
+            .
+          </p>
         </div>
 
         {/* Mission */}
