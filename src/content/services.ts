@@ -46,6 +46,7 @@ export const servicesContent: ServicesContent = {
         "Standout custom websites or modern redesigns built on Google Cloud with zero agency markups.",
       bullets: [
         "High-speed React website redesign launched on Google Firebase ($0/mo base hosting)",
+        "Local SEO & citation setup for Lake Jackson / 77566",
         "Migrate from third-party subscription platforms and traditional CMS hosting to true 100% Google account ownership",
         "Official business email (you@yourcompany.com) via Google Workspace",
         "Plain-English walkthrough training so you can edit text without code",

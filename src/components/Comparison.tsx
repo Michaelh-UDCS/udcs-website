@@ -55,13 +55,13 @@ export const Comparison: React.FC = () => {
           <tr>
             <th
               scope="col"
-              className="w-1/2 px-3 py-2.5 text-[0.65rem] font-bold uppercase tracking-widest text-cream/50 border-b border-cream/10 bg-navy/30"
+              className="w-1/2 px-3 py-2.5 text-[0.65rem] font-bold uppercase tracking-widest text-cream/80 border-b border-cream/10 bg-navy/30"
             >
               {matrixThemLabel}
             </th>
             <th
               scope="col"
-              className="w-1/2 px-3 py-2.5 text-[0.65rem] font-bold uppercase tracking-widest text-gold border-b border-gold/25 bg-gold/5"
+              className="w-1/2 px-3 py-2.5 text-[0.65rem] font-bold uppercase tracking-widest text-gold border-b border-gold/25 bg-charcoal-950"
             >
               {matrixUsLabel}
             </th>

@@ -89,6 +89,16 @@ export const CaseStudiesPage: React.FC = () => {
           <p className="text-cream/70 text-lg md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
             {pageSubhead}
           </p>
+          <p className="text-cream/60 text-base md:text-lg max-w-2xl mx-auto font-light leading-relaxed mt-4">
+            Based in Brazoria County — see our{' '}
+            <Link
+              to="/services/lake-jackson-tx"
+              className="text-gold hover:text-cream underline underline-offset-4 decoration-gold/40 transition-colors duration-300 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            >
+              Lake Jackson web design &amp; local SEO
+            </Link>{' '}
+            page for local services.
+          </p>
         </header>
 
         <div className="space-y-14 md:space-y-20">

@@ -1,7 +1,7 @@
-# MISSION CONTROL — Ultra-Premium Gate 100
+﻿# MISSION CONTROL — Ultra-Premium Gate 100
 
 **Date:** 2026-09-23  
-**Workspace root:** `C:\Users\micha\Desktop\UDCS Website`  
+**Workspace root:** `C:\Users\mhuerta\udcs-website`  
 **Account:** `michael@universal-dynamic.com`  
 **Live:** Audit remediation **2026-09-23** · commits **`0c533ee`** + **`a444104`** pushed `origin/master` · Firebase `universal-dynamic-website` · LM **2026-09-23 11:30:51 GMT** · IndexNow **200** · https://universal-dynamic.com
 

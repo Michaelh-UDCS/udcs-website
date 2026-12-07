@@ -1,4 +1,4 @@
-# Universal Dynamic Consulting Services (UDCS) - Workspace Locations & Connections
+﻿# Universal Dynamic Consulting Services (UDCS) - Workspace Locations & Connections
 
 This document details the exact file locations, file names, Git repository configuration, and Firebase settings connected to **michael@universal-dynamic.com**.
 
@@ -6,15 +6,16 @@ This document details the exact file locations, file names, Git repository confi
 
 ## 📁 1. Workspace Directory & Root Location
 
-* **Root Path (Windows)**: `C:\Users\micha\Desktop\UDCS Website`
-* **Root Path (POSIX/Git)**: `/c/Users/micha/Desktop/UDCS Website`
+* **Root Path (Windows / CF_Compress)**: `C:\Users\mhuerta\udcs-website`
+* **Root Path (POSIX/Git)**: `/c/Users/mhuerta/udcs-website`
 * **Primary Project**: Universal Dynamic Consulting Services LLC Website (`universal-dynamic.com`)
+* **Deprecated paths (ignore)**: `C:\Users\micha\Desktop\UDCS Website`, `g:\My Drive\UDCS Website`, Desktop `\UDCS-Website` empty folder
 
 ---
 
 ## 🐙 2. Git Configuration & Repository
 
-* **Git Config File Location**: `C:\Users\micha\Desktop\UDCS Website\.git\config`
+* **Git Config File Location**: `C:\Users\mhuerta\udcs-website\.git\config`
 * **Remote Origin URL**: `https://github.com/Michaelh-UDCS/udcs-website.git`
 * **Configured User Name**: `Michael Huerta`
 * **Configured User Email**: `michael@universal-dynamic.com`
@@ -26,14 +27,14 @@ This document details the exact file locations, file names, Git repository confi
 ## 🔥 3. Firebase Configuration & Deployment
 
 * **Firebase Account Owner**: `michael@universal-dynamic.com` (Google Workspace)
-* **Active Project Configuration File**: `C:\Users\micha\Desktop\UDCS Website\.firebaserc`
+* **Active Project Configuration File**: `C:\Users\mhuerta\udcs-website\.firebaserc`
   * `default`: `universal-dynamic-website`
   * `launch`: `gen-lang-client-0976388753`
-* **Firebase Infrastructure File**: `C:\Users\micha\Desktop\UDCS Website\firebase.json`
+* **Firebase Infrastructure File**: `C:\Users\mhuerta\udcs-website\firebase.json`
   * **Hosting Site**: `universal-dynamic-website`
   * **Public Directory**: `dist`
-  * **Firestore Rules File**: `C:\Users\micha\Desktop\UDCS Website\firestore.rules`
-  * **Storage Rules File**: `C:\Users\micha\Desktop\UDCS Website\storage.rules`
+  * **Firestore Rules File**: `C:\Users\mhuerta\udcs-website\firestore.rules`
+  * **Storage Rules File**: `C:\Users\mhuerta\udcs-website\storage.rules`
 * **Firebase Project Number**: `879702190148`
 * **Firebase Console URL**: [Firebase Console universal-dynamic-website](https://console.firebase.google.com/project/universal-dynamic-website/overview)
 * **Live Hosting Subdomain**: [https://universal-dynamic-website.web.app](https://universal-dynamic-website.web.app)
@@ -45,22 +46,22 @@ This document details the exact file locations, file names, Git repository confi
 
 | File Name | Exact Absolute Path | Purpose / Description |
 | :--- | :--- | :--- |
-| **`.git/config`** | `C:\Users\micha\Desktop\UDCS Website\.git\config` | Git remote and user identity config |
-| **`.firebaserc`** | `C:\Users\micha\Desktop\UDCS Website\.firebaserc` | Firebase project aliases (`universal-dynamic-website`) |
-| **`firebase.json`** | `C:\Users\micha\Desktop\UDCS Website\firebase.json` | Firebase hosting headers, rewrites, and rules config |
-| **`firestore.rules`** | `C:\Users\micha\Desktop\UDCS Website\firestore.rules` | Security rules for Cloud Firestore |
-| **`storage.rules`** | `C:\Users\micha\Desktop\UDCS Website\storage.rules` | Security rules for Firebase Storage |
-| **`package.json`** | `C:\Users\micha\Desktop\UDCS Website\package.json` | Project dependencies, Vite SSG scripts, deploy tasks |
-| **`vite.config.ts`** | `C:\Users\micha\Desktop\UDCS Website\vite.config.ts` | Vite bundler & build configuration |
-| **`index.html`** | `C:\Users\micha\Desktop\UDCS Website\index.html` | Application entry HTML, SEO metadata, JSON-LD schemas |
-| **`Deploy Website.bat`** | `C:\Users\micha\Desktop\UDCS Website\Deploy Website.bat` | Automated deployment batch script |
-| **`DEPLOY-FIX.md`** | `C:\Users\micha\Desktop\UDCS Website\DEPLOY-FIX.md` | Domain targeting & troubleshooting guide |
-| **`README.md`** | `C:\Users\micha\Desktop\UDCS Website\README.md` | General repo readme & project overview |
-| **`SEO_CLIENT_CHECKLIST.md`** | `C:\Users\micha\Desktop\UDCS Website\SEO_CLIENT_CHECKLIST.md` | Multi-platform NAP and citation checklist |
-| **`src/App.tsx`** | `C:\Users\micha\Desktop\UDCS Website\src\App.tsx` | Main application routing component |
-| **`src/seo.ts`** | `C:\Users\micha\Desktop\UDCS Website\src\seo.ts` | Meta tags, schema generators, route SEO |
-| **`public/robots.txt`** | `C:\Users\micha\Desktop\UDCS Website\public\robots.txt` | Crawler instructions and sitemap link |
-| **`public/sitemap.xml`** | `C:\Users\micha\Desktop\UDCS Website\public\sitemap.xml` | Search engine indexing sitemap |
+| **`.git/config`** | `C:\Users\mhuerta\udcs-website\.git\config` | Git remote and user identity config |
+| **`.firebaserc`** | `C:\Users\mhuerta\udcs-website\.firebaserc` | Firebase project aliases (`universal-dynamic-website`) |
+| **`firebase.json`** | `C:\Users\mhuerta\udcs-website\firebase.json` | Firebase hosting headers, rewrites, and rules config |
+| **`firestore.rules`** | `C:\Users\mhuerta\udcs-website\firestore.rules` | Security rules for Cloud Firestore |
+| **`storage.rules`** | `C:\Users\mhuerta\udcs-website\storage.rules` | Security rules for Firebase Storage |
+| **`package.json`** | `C:\Users\mhuerta\udcs-website\package.json` | Project dependencies, Vite SSG scripts, deploy tasks |
+| **`vite.config.ts`** | `C:\Users\mhuerta\udcs-website\vite.config.ts` | Vite bundler & build configuration |
+| **`index.html`** | `C:\Users\mhuerta\udcs-website\index.html` | Application entry HTML, SEO metadata, JSON-LD schemas |
+| **`Deploy Website.bat`** | `C:\Users\mhuerta\udcs-website\Deploy Website.bat` | Automated deployment batch script |
+| **`DEPLOY-FIX.md`** | `C:\Users\mhuerta\udcs-website\DEPLOY-FIX.md` | Domain targeting & troubleshooting guide |
+| **`README.md`** | `C:\Users\mhuerta\udcs-website\README.md` | General repo readme & project overview |
+| **`SEO_CLIENT_CHECKLIST.md`** | `C:\Users\mhuerta\udcs-website\SEO_CLIENT_CHECKLIST.md` | Multi-platform NAP and citation checklist |
+| **`src/App.tsx`** | `C:\Users\mhuerta\udcs-website\src\App.tsx` | Main application routing component |
+| **`src/seo.ts`** | `C:\Users\mhuerta\udcs-website\src\seo.ts` | Meta tags, schema generators, route SEO |
+| **`public/robots.txt`** | `C:\Users\mhuerta\udcs-website\public\robots.txt` | Crawler instructions and sitemap link |
+| **`public/sitemap.xml`** | `C:\Users\mhuerta\udcs-website\public\sitemap.xml` | Search engine indexing sitemap |
 
 ---
 

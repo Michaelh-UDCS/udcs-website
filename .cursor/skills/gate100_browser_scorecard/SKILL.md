@@ -7,7 +7,7 @@ description: Mandatory Gate 100 post-build / post-deploy scorecard SOP — lab L
 
 **Canonical skill (single source of truth):**
 
-`C:\Users\micha\OneDrive - freeweld.com\Antigravity\skills\gate100_browser_scorecard\SKILL.md`
+Canonical skill: user/Antigravity `gate100_browser_scorecard` (or Cursor skills copy). Local clone: `C:\Users\mhuerta\udcs-website`
 
 **Also linked as Cursor personal skill:**
 
