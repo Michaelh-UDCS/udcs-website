@@ -6,6 +6,8 @@
 
 - [Home](https://universal-dynamic.com/): Cloud web design, local SEO, and Texas business setup with Day-1 site ownership.
 - [Lake Jackson, TX Services](https://universal-dynamic.com/services/lake-jackson-tx): Web design & local SEO for Lake Jackson / 77566, Maps visibility, and supporting Texas filings / SAM.gov.
+- [Brazoria County Services](https://universal-dynamic.com/services/brazoria-county-tx): County-wide web design and local SEO from a Lake Jackson base—no thin city doorway pages.
+- [Case Studies](https://universal-dynamic.com/case-studies): Live client-owned launches (Iron Prairie, The Barbershop by Mike, Max Press).
 - [Google Workspace for Startups](https://universal-dynamic.com/guides/google-workspace-for-startups): Practical Workspace setup guide for new Texas businesses.
 - [Local SEO for Texas SABs](https://universal-dynamic.com/guides/local-seo-texas-service-area): Service-area local SEO method—hide street, accurate areas, one deep geo page.
 - [Mode A SSG + Firebase](https://universal-dynamic.com/guides/mode-a-ssg-firebase-hosting): Why UDCS ships zero-hydration SSG on Firebase Hosting Classic.
@@ -26,6 +28,7 @@
 
 - About & Credentials: https://universal-dynamic.com/about
 - Contact & Direct Quote: https://universal-dynamic.com/contact
+- Case Studies: https://universal-dynamic.com/case-studies
 - Privacy Policy: https://universal-dynamic.com/privacy-policy
 - Terms of Service: https://universal-dynamic.com/terms-of-service
 - Full Documentation: https://universal-dynamic.com/llms-full.txt

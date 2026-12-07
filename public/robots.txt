@@ -39,6 +39,10 @@ Allow: /
 # ── GENERAL CRAWLERS ─────────────────────────────────────────
 User-agent: *
 Allow: /
+# noindex utility routes — keep out of discovery crawl budgets
+Disallow: /thank-you
+Disallow: /family-worship-assistant
+Disallow: /404
 
 # ── TRAINING / DATASET OPT-OUT (DEFAULT DISALLOW) ────────────
 # GPTBot = OpenAI foundation-model training (distinct from OAI-SearchBot).

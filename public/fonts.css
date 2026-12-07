@@ -1,8 +1,8 @@
 /* Gate 100 font budget: TWO files only.
    Cormorant 500 = display/h1. Inter 400 = UI body/chrome.
-   Served as /fonts.css (public/) — deferred until window load so WOFF2
-   never contends with LCP. Size-adjusted fallbacks live in index.html critical CSS.
-   Keep this file in sync with public/fonts.css (copy source of truth). */
+   Served as /fonts.css (public/) — non-blocking via preload + print→all activator
+   in index.html (keeps WOFF2 off the blocking LCP path). Size-adjusted fallbacks
+   live in index.html critical CSS. */
 
 @font-face {
   font-family: 'Cormorant Garamond';

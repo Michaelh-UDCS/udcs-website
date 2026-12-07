@@ -64,7 +64,7 @@ Avoid AI-slop defaults (purple gradients, warm-cream + terracotta, broadsheet ha
 
 Only confirmed profiles belong in `siteConfig.sameAs` and JSON-LD:
 
-* LinkedIn, X, Facebook, YouTube (see `siteConfig`)
+* LinkedIn, X, Facebook, and confirmed listings only (see `siteConfig`) — never invent YouTube / Maps / Apple / Bing URLs
 * **Do not** invent Maps / Apple / Bing URLs
 * After GBP / Apple Business Connect / Bing Places are claimed, append real listing URLs to `siteConfig.sameAs` and mirror in `index.html` JSON-LD
 
