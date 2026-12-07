@@ -118,7 +118,7 @@ export const AboutPage: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Michael Huerta on LinkedIn"
-                  className="text-cream/50 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
+                  className="text-cream/70 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
                 >
                   <Linkedin size={18} strokeWidth={1.5} aria-hidden="true" />
                 </a>

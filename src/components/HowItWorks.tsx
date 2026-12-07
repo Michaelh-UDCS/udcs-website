@@ -60,7 +60,7 @@ export const HowItWorks: React.FC = () => {
             {services.map((svc) => (
               <li key={svc.title} className="text-center sm:text-left">
                 <strong className="block text-cream font-display text-lg mb-1">{svc.title}</strong>
-                <span className="text-cream/55 text-xs font-light font-sans leading-relaxed">
+                <span className="text-cream/65 text-xs font-light font-sans leading-relaxed">
                   {svc.line}
                 </span>
               </li>

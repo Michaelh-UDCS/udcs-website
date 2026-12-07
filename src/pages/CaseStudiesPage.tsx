@@ -119,7 +119,7 @@ export const CaseStudiesPage: React.FC = () => {
           <p className="text-cream font-display text-2xl md:text-3xl font-medium mb-3">
             {pageCtaLead}
           </p>
-          <p className="text-cream/55 text-sm font-light font-sans max-w-lg mx-auto mb-8">
+          <p className="text-cream/65 text-sm font-light font-sans max-w-lg mx-auto mb-8">
             Universal Dynamic Consulting Services LLC transfers Day-1 Google Cloud ownership with $0 monthly agency fees—same model as the launches above.
           </p>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-5">

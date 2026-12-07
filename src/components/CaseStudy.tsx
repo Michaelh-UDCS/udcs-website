@@ -59,7 +59,7 @@ export const CaseStudy: React.FC = () => {
           <h3 className="text-2xl md:text-3xl font-display font-bold text-cream leading-tight mb-2">
             {featured.client}
           </h3>
-          <p className="text-cream/50 text-xs font-sans mb-5">{featured.location}</p>
+          <p className="text-cream/70 text-xs font-sans mb-5">{featured.location}</p>
 
           <p className="text-cream/75 text-sm md:text-base font-light leading-relaxed font-sans mb-6">
             {featured.pillars.map((p) => p.subtitle).join(' ')}
@@ -68,19 +68,19 @@ export const CaseStudy: React.FC = () => {
           <dl className="space-y-2.5 text-xs font-sans border-y border-gold/15 py-4 mb-6">
             {location && (
               <div className="flex justify-between gap-4">
-                <dt className="text-cream/55">{location.label}</dt>
+                <dt className="text-cream/65">{location.label}</dt>
                 <dd className="text-cream font-medium text-right">{location.value}</dd>
               </div>
             )}
             {highlight && (
               <div className="flex justify-between gap-4">
-                <dt className="text-cream/55">{highlight.label}</dt>
+                <dt className="text-cream/65">{highlight.label}</dt>
                 <dd className="text-gold font-bold text-right">{highlight.value}</dd>
               </div>
             )}
             {status && (
               <div className="flex justify-between gap-4">
-                <dt className="text-cream/55">{status.label}</dt>
+                <dt className="text-cream/65">{status.label}</dt>
                 <dd className="text-emerald-400 font-medium text-right flex items-center justify-end gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" aria-hidden="true" />
                   {status.value}
