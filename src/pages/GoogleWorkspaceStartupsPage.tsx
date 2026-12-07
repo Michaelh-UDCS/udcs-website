@@ -93,9 +93,10 @@ export const GoogleWorkspaceStartupsPage: React.FC = () => {
       <div className="container mx-auto px-6 md:px-12 max-w-5xl">
         <BreadcrumbNav
           className="mb-10"
-          currentHref={PAGE_PATH}
+          currentHref={meta.canonical}
           items={[
-            { name: 'Guides', href: PAGE_PATH },
+            // No /guides index — do not invent a Guides URL (GSC invalid / duplicate item).
+            { name: 'Guides' },
             { name: 'Google Workspace for Startups', href: PAGE_PATH },
           ]}
         />

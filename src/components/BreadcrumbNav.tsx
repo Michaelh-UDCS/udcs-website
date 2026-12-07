@@ -27,6 +27,59 @@ function absoluteUrl(href: string): string {
   return `${SITE_ORIGIN}${href.startsWith('/') ? href : `/${href}`}`;
 }
 
+/**
+ * Build BreadcrumbList JSON-LD. Every ListItem must include an absolute `item` URL.
+ * Intermediate crumbs without an href stay in the visual nav but are omitted from schema
+ * (there is no /guides index; inventing a URL fails Search Console).
+ */
+export function buildBreadcrumbListSchema(
+  items: BreadcrumbItem[],
+  currentHref?: string,
+): {
+  '@context': 'https://schema.org';
+  '@type': 'BreadcrumbList';
+  itemListElement: Array<{
+    '@type': 'ListItem';
+    position: number;
+    name: string;
+    item: string;
+  }>;
+} {
+  const crumbs: BreadcrumbItem[] =
+    items[0]?.name === 'Home'
+      ? [{ name: 'Home', href: items[0].href ?? '/' }, ...items.slice(1)]
+      : [{ name: 'Home', href: '/' }, ...items];
+
+  const schemaCrumbs: Array<{ name: string; item: string }> = [];
+
+  crumbs.forEach((item, index) => {
+    const isLast = index === crumbs.length - 1;
+    const href = item.href ?? (isLast ? currentHref : undefined);
+    if (!href) return;
+    schemaCrumbs.push({ name: item.name, item: absoluteUrl(href) });
+  });
+
+  // Last crumb must always resolve (callers pass currentHref / last href).
+  if (schemaCrumbs.length === 0 && currentHref) {
+    const last = crumbs[crumbs.length - 1];
+    schemaCrumbs.push({
+      name: last?.name ?? 'Page',
+      item: absoluteUrl(currentHref),
+    });
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: schemaCrumbs.map((crumb, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: crumb.name,
+      item: crumb.item,
+    })),
+  };
+}
+
 export const BreadcrumbNav: React.FC<BreadcrumbNavProps> = ({
   items,
   className = '',
@@ -37,23 +90,7 @@ export const BreadcrumbNav: React.FC<BreadcrumbNavProps> = ({
       ? [{ name: 'Home', href: items[0].href ?? '/' }, ...items.slice(1)]
       : [{ name: 'Home', href: '/' }, ...items];
 
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: crumbs.map((item, index) => {
-      const isLast = index === crumbs.length - 1;
-      const href = item.href ?? (isLast ? currentHref : undefined);
-      const entry: Record<string, unknown> = {
-        '@type': 'ListItem',
-        position: index + 1,
-        name: item.name,
-      };
-      if (href) {
-        entry.item = absoluteUrl(href);
-      }
-      return entry;
-    }),
-  };
+  const breadcrumbSchema = buildBreadcrumbListSchema(items, currentHref);
 
   return (
     <>
@@ -74,7 +111,10 @@ export const BreadcrumbNav: React.FC<BreadcrumbNavProps> = ({
                   />
                 )}
                 {isLast || !item.href ? (
-                  <span className="text-cream/75" aria-current="page">
+                  <span
+                    className="text-cream/75"
+                    {...(isLast ? { 'aria-current': 'page' as const } : {})}
+                  >
                     {item.name}
                   </span>
                 ) : (
