@@ -108,10 +108,13 @@ export const Contact: React.FC = () => {
                     id="type"
                     name="type"
                     required
-                    defaultValue={inquiryOptions[0]}
+                    defaultValue=""
                     className="ud-input ud-input--select"
                     title="Primary need"
                   >
+                    <option value="" disabled className="bg-charcoal-950 text-cream">
+                      Select a primary need
+                    </option>
                     {inquiryOptions.map((opt) => (
                       <option key={opt} value={opt} className="bg-charcoal-950 text-cream">
                         {opt}
@@ -141,7 +144,7 @@ export const Contact: React.FC = () => {
 
             {/* Progressive disclosure — platform / payments / URL optional */}
             <details className="border border-gold/15 bg-charcoal-950/40 open:border-gold/30">
-              <summary className="cursor-pointer list-none px-4 py-3 text-left text-xs uppercase tracking-[0.18em] text-gold font-bold">
+              <summary className="cursor-pointer list-none min-h-11 px-4 py-3 text-left text-xs uppercase tracking-[0.18em] text-gold font-bold focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold [&::-webkit-details-marker]:hidden">
                 More details (optional)
               </summary>
               <div className="px-4 pb-5 pt-2 grid grid-cols-1 md:grid-cols-3 gap-8">

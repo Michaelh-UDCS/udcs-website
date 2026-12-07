@@ -41,17 +41,17 @@ export const NotFoundPage: React.FC = () => {
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             to="/"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-navy hover:bg-navy/80 text-cream border border-gold/30 text-xs uppercase tracking-widest font-sans font-bold transition-all hover:border-gold hover:shadow-[0_0_15px_rgba(197,165,114,0.15)] focus-visible:ring-1 focus-visible:ring-gold"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 min-h-11 px-8 py-3.5 bg-navy hover:bg-navy/80 text-cream border border-gold/30 text-xs uppercase tracking-widest font-sans font-bold transition-all hover:border-gold hover:shadow-[0_0_15px_rgba(197,165,114,0.15)] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold"
           >
-            <Home className="w-4 h-4 text-gold" strokeWidth={1.5} />
+            <Home className="w-4 h-4 text-gold" strokeWidth={1.5} aria-hidden="true" />
             Return Home
           </Link>
 
           <Link
             to="/contact"
-            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-3.5 bg-transparent border border-gold/20 text-cream hover:text-gold hover:border-gold/60 text-xs uppercase tracking-widest font-sans transition-colors focus-visible:ring-1 focus-visible:ring-gold"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-3 min-h-11 px-8 py-3.5 bg-transparent border border-gold/20 text-cream hover:text-gold hover:border-gold/60 text-xs uppercase tracking-widest font-sans transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold"
           >
-            <Mail className="w-4 h-4" strokeWidth={1.5} />
+            <Mail className="w-4 h-4" strokeWidth={1.5} aria-hidden="true" />
             Contact Michael
           </Link>
         </div>

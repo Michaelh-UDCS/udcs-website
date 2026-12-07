@@ -43,17 +43,23 @@ export const ThankYouPage: React.FC = () => {
           <div className="border-t border-gold/10 pt-6 mb-8 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
             <div className="p-4 bg-charcoal-950/40 border border-gold/10">
               <p className="text-gold text-[10px] font-bold uppercase tracking-widest mb-1 flex items-center gap-2">
-                <Phone className="w-3.5 h-3.5" /> Urgent Questions?
+                <Phone className="w-3.5 h-3.5" aria-hidden="true" /> Urgent Questions?
               </p>
-              <a href="tel:+19794176489" className="text-cream hover:text-gold text-sm font-medium transition-colors">
+              <a
+                href="tel:+19794176489"
+                className="inline-flex min-h-11 items-center text-cream hover:text-gold text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold"
+              >
                 (979) 417-6489
               </a>
             </div>
             <div className="p-4 bg-charcoal-950/40 border border-gold/10">
               <p className="text-gold text-[10px] font-bold uppercase tracking-widest mb-1 flex items-center gap-2">
-                <Mail className="w-3.5 h-3.5" /> Direct Email
+                <Mail className="w-3.5 h-3.5" aria-hidden="true" /> Direct Email
               </p>
-              <a href="mailto:michael@universal-dynamic.com" className="text-cream hover:text-gold text-sm font-medium transition-colors">
+              <a
+                href="mailto:michael@universal-dynamic.com"
+                className="inline-flex min-h-11 items-center text-cream hover:text-gold text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold"
+              >
                 michael@universal-dynamic.com
               </a>
             </div>
@@ -61,9 +67,9 @@ export const ThankYouPage: React.FC = () => {
 
           <a
             href="/"
-            className="inline-flex items-center gap-2 px-8 py-3.5 bg-navy hover:bg-navy/80 text-cream border border-gold/30 text-xs uppercase tracking-widest font-bold transition-all hover:border-gold hover:shadow-[0_0_15px_rgba(197,165,114,0.2)]"
+            className="inline-flex items-center gap-2 min-h-11 px-8 py-3.5 bg-navy hover:bg-navy/80 text-cream border border-gold/30 text-xs uppercase tracking-widest font-bold transition-all hover:border-gold hover:shadow-[0_0_15px_rgba(197,165,114,0.2)] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-gold"
           >
-            <ArrowLeft className="w-4 h-4" /> Return to Homepage
+            <ArrowLeft className="w-4 h-4" aria-hidden="true" /> Return to Homepage
           </a>
         </div>
       </div>
