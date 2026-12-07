@@ -32,7 +32,7 @@ export const PrivacyPolicyPage: React.FC = () => {
             <h1 className="font-display font-medium text-4xl sm:text-5xl text-white mb-4">
               Privacy Policy
             </h1>
-            <p className="text-cream/70 text-sm font-light">Last updated: September 2026</p>
+            <p className="text-cream/70 text-sm font-light">Last updated: December 2026</p>
           </header>
 
           <div className="prose-style space-y-10 text-cream/85 font-light leading-relaxed">
@@ -64,8 +64,8 @@ export const PrivacyPolicyPage: React.FC = () => {
                 <li><strong className="text-cream">Google Firebase Hosting</strong> — serves this website. Subject to Google's Privacy Policy.</li>
                 <li><strong className="text-cream">Google Analytics 4</strong> — measures page views and engagement after you interact with the site (or after a delay for non-interactive visits). Subject to <a href="https://policies.google.com/privacy" className="text-gold underline hover:text-gold/80" rel="noopener noreferrer" target="_blank">Google's Privacy Policy</a>.</li>
                 <li><strong className="text-cream">Self-Hosted Typography</strong> — all font files are served locally from our origin server with zero third-party font tracking.</li>
-                <li><strong className="text-cream">FormSubmit.co</strong> — processes contact form submissions and delivers them to our email. No data is stored by FormSubmit beyond message delivery.</li>
-                <li><strong className="text-cream">Search &amp; AI citation crawlers</strong> — our robots.txt allows search/citation bots (Googlebot, Bingbot, Claude-SearchBot, OAI-SearchBot, PerplexityBot, DuckDuckBot, Applebot, Bravebot) and disallows default training crawlers (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, meta-externalagent).</li>
+                <li><strong className="text-cream">FormSubmit.co</strong> — acts as a form processor: it receives the fields you submit (name, email, phone if provided, message, and optional project details) and emails them to us. Delivery uses FormSubmit’s infrastructure; retention and subprocessors are governed by <a href="https://formsubmit.co/privacy.pdf" className="text-gold underline hover:text-gold/80" rel="noopener noreferrer" target="_blank">FormSubmit’s privacy policy</a>. We keep inquiry copies in our inbox only as long as needed to respond. A built-in FormSubmit captcha and honeypot help reduce spam.</li>
+                <li><strong className="text-cream">Search &amp; AI citation crawlers</strong> — our robots.txt allows search/citation bots (Googlebot, Bingbot, Claude-SearchBot, Claude-User, OAI-SearchBot, ChatGPT-User, PerplexityBot, DuckDuckBot, Applebot, Bravebot) and disallows training-oriented crawlers (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, meta-externalagent, and related dataset bots).</li>
               </ul>
             </section>
 

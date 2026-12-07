@@ -1,0 +1,5 @@
+Contact: mailto:michael@universal-dynamic.com
+Expires: 2027-12-07T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://universal-dynamic.com/.well-known/security.txt
+Policy: https://universal-dynamic.com/privacy-policy
