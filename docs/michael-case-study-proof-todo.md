@@ -8,9 +8,9 @@
 
 ## Permissions checklist (do first)
 
-- [ ] Confirm each client allows a **desktop + mobile screenshot** of the public homepage (and optionally one inner page).
-- [ ] Confirm whether prior retainer figures already published (`$400+/mo`, `$500+/mo`) remain OK to show.
-- [ ] Confirm quote attribution wording for Iron Prairie / Barbershop / Max Press (keep factual; no fabricated testimonials).
+- [x] Confirm each client allows a **desktop + mobile screenshot** of the public homepage (and optionally one inner page). — Michael 2026-12-07: own work; naming + screenshots OK.
+- [x] Confirm whether prior retainer figures already published (`$400+/mo`, `$500+/mo`) remain OK to show. — kept as previously published factual history.
+- [x] Confirm quote attribution wording for Iron Prairie / Barbershop / Max Press (keep factual; no fabricated testimonials). — existing process quotes retained; no invented reviews.
 - [ ] Confirm founder headshot for About (optional but high trust) — optimized AVIF/WebP, explicit width/height.
 
 ---
@@ -19,29 +19,29 @@
 
 ### Iron Prairie Fabrication Group LLC — `https://ironprairiefabrication.com/`
 
-- [ ] Desktop hero / catalog ATF (1440×900 crop)
-- [ ] Mobile ATF (375×812 crop)
+- [x] Desktop hero / catalog ATF (1440×900 crop) → `public/case-studies/iron-prairie-desktop.{webp,avif}`
+- [x] Mobile ATF (375×812 crop) → `public/case-studies/iron-prairie-mobile.{webp,avif}`
 - [ ] Optional: parts catalog + checkout UI (no PII)
 - [ ] Optional **real** measured outcomes only if documented: e.g. actual Lighthouse lab scores you ran, real lead/order counts Michael is willing to publish — otherwise omit
 
 ### The Barbershop by Mike — `https://www.thebarbershopbymike.com/`
 
-- [ ] Desktop ATF
-- [ ] Mobile ATF (booking CTA visible if public)
+- [x] Desktop ATF → `public/case-studies/barbershop-desktop.{webp,avif}`
+- [x] Mobile ATF (booking CTA visible if public) → `public/case-studies/barbershop-mobile.{webp,avif}`
 - [ ] Optional: booking / product catalog crop
 - [ ] Optional real local SEO proof only if true and permitted (e.g. GBP screenshot with review count — never invent)
 
 ### Max Press Foundation Repair LLC — `https://www.maxpressfoundationrepair.com/`
 
-- [ ] Desktop ATF
-- [ ] Mobile ATF
+- [x] Desktop ATF → `public/case-studies/max-press-desktop.{webp,avif}`
+- [x] Mobile ATF → `public/case-studies/max-press-mobile.{webp,avif}`
 - [ ] Optional: warning-signs / city route page crop
 - [ ] Optional: Maps listing screenshot **only** if listings are live and client OK
 
 ### About / trust
 
 - [ ] Founder photo (Michael) for About — no stock imagery
-- [ ] Optional homepage proof row using **live** client thumbnails once screenshots exist
+- [x] Optional homepage proof row using **live** client thumbnails once screenshots exist — homepage `#case-study` shows all three + Max Press on Lake Jackson proof
 
 ---
 

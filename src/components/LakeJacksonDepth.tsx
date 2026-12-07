@@ -94,6 +94,29 @@ export const LakeJacksonDepth: React.FC = () => {
           <div className="space-y-10">
             {proof.items.map((item) => (
               <article key={item.client} className="border-t border-gold/15 pt-8">
+                {item.screenshot && (
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block mb-5 border border-gold/20 overflow-hidden focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                    aria-label={`${item.linkLabel}: ${item.client}`}
+                  >
+                    <picture>
+                      <source srcSet={item.screenshot.avif} type="image/avif" />
+                      <source srcSet={item.screenshot.webp} type="image/webp" />
+                      <img
+                        src={item.screenshot.webp}
+                        alt={item.screenshot.alt}
+                        width={item.screenshot.width}
+                        height={item.screenshot.height}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-auto aspect-[8/5] object-cover object-top"
+                      />
+                    </picture>
+                  </a>
+                )}
                 <h3 className="font-display text-2xl text-cream mb-1">{item.client}</h3>
                 <p className="text-gold text-sm tracking-wide mb-4">{item.location}</p>
                 <p className="text-cream/70 font-light leading-relaxed mb-4">{item.blurb}</p>
