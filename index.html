@@ -49,12 +49,23 @@
     /* Form controls must be cream-on-charcoal before async CSS — UA black text fails contrast */
     input,select,textarea{color:#e0e0e0;background:#0a0a0a;caret-color:#c5a572;color-scheme:dark}
     input::placeholder,textarea::placeholder{color:rgba(224,224,224,.55)}
+    /* Card geometry before async app CSS — prevents case-study CLS when .ud-card__body padding lands */
+    .ud-card{position:relative;overflow:hidden}
+    .ud-card__body{position:relative;z-index:10;padding:2rem;height:100%;box-sizing:border-box}
+    /* Layout shell before async Tailwind — width changes otherwise resize aspect-ratio media (CLS) */
+    .container{width:100%;margin-left:auto;margin-right:auto;padding-left:1.5rem;padding-right:1.5rem;box-sizing:border-box}
+    @media (min-width:768px){.container{padding-left:3rem;padding-right:3rem}}
+    .max-w-6xl{max-width:72rem}
+    .mx-auto{margin-left:auto;margin-right:auto}
   </style>
 
   <!-- Inline Reveal Arming (Zero flicker on slow connections; no-op when JS disabled) -->
   <script>document.documentElement.classList.add('js-reveal')</script>
-  <!-- Defer WOFF2 until after load — keeps ~86KB fonts off the LCP critical path -->
-  <script>addEventListener('load',function(){var l=document.createElement('link');l.rel='stylesheet';l.href='/fonts.css';document.head.appendChild(l)})</script>
+  <!-- Non-blocking fonts: preload WOFF2 + print→all swap (CSP: no script-src-attr; hashed activator below). -->
+  <link rel="preload" href="/fonts/CormorantGaramond-500-normal-1.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/Inter-400-normal-5.woff2" as="font" type="font/woff2" crossorigin />
+  <link id="ud-fonts-css" rel="stylesheet" href="/fonts.css" media="print" />
+  <script>(function(l){if(l)l.media='all';})(document.getElementById('ud-fonts-css'));</script>
   <noscript><link rel="stylesheet" href="/fonts.css"></noscript>
 </head>
 
