@@ -77,7 +77,7 @@ export const Comparison: React.FC = () => {
                   <strong className="block text-cream/85 text-sm font-medium leading-snug mb-0.5">
                     {stripTrailingColon(them.title)}
                   </strong>
-                  <span className="block text-cream/55 text-xs font-light leading-snug">
+                  <span className="block text-cream/65 text-xs font-light leading-snug">
                     {them.mobileLine ?? them.description}
                   </span>
                 </td>

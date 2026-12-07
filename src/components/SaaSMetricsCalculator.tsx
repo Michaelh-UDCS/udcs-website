@@ -178,7 +178,7 @@ export const SaaSMetricsCalculator: React.FC = () => {
       </div>
 
       <details className="border-t border-gold/10 pt-3 group">
-        <summary className="text-[10px] text-cream/55 uppercase tracking-wider font-sans cursor-pointer list-none flex justify-between items-center min-h-11 focus-visible:outline focus-visible:outline-1 focus-visible:outline-gold [&::-webkit-details-marker]:hidden">
+        <summary className="text-[10px] text-cream/65 uppercase tracking-wider font-sans cursor-pointer list-none flex justify-between items-center min-h-11 focus-visible:outline focus-visible:outline-1 focus-visible:outline-gold [&::-webkit-details-marker]:hidden">
           Legal & trademark notice
           <span className="text-gold/60 group-open:rotate-180 transition-transform" aria-hidden="true">▾</span>
         </summary>
