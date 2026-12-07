@@ -18,6 +18,10 @@ export interface LocalServiceProps {
     robots?: string;
   };
   schema: any;
+  /** Optional extra JSON-LD graphs (e.g. FAQPage) injected beside the primary schema. */
+  extraSchemas?: object[];
+  /** Localized depth sections rendered after Solutions, before the map. */
+  children?: React.ReactNode;
   heroHeadline: React.ReactNode;
   heroSubheadline: React.ReactNode;
   heroBody: string;
@@ -95,6 +99,9 @@ export const LocalServicePage: React.FC<LocalServiceProps> = (props) => {
         <meta name="twitter:title" content={props.meta.title} />
         <meta name="twitter:description" content={props.meta.description} />
         <script type="application/ld+json">{JSON.stringify(props.schema)}</script>
+        {props.extraSchemas?.map((extra, index) => (
+          <script key={index} type="application/ld+json">{JSON.stringify(extra)}</script>
+        ))}
       </Head>
       
       <LocalHero props={props} />
@@ -103,6 +110,7 @@ export const LocalServicePage: React.FC<LocalServiceProps> = (props) => {
           only the schema, metadata, and hero are highly localized. */}
       <Comparison />
       <Solutions />
+      {props.children}
       
       {/* Localized Map & Contact CTA Section */}
       <section className="bg-charcoal-900 py-24 relative overflow-hidden border-t border-navy">

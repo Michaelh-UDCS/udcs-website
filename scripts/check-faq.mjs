@@ -3,6 +3,7 @@
 const htmlFiles = [
   'dist/index.html',
   'dist/guides/google-workspace-for-startups.html',
+  'dist/services/lake-jackson-tx.html',
 ];
 
 function extractFaqSchema(html, label) {

@@ -1,7 +1,8 @@
 import React from 'react';
 import { LocalServicePage } from './LocalServicePage';
+import { LakeJacksonDepth } from '../components/LakeJacksonDepth';
 import { routeMeta } from '../seo';
-import { lakeJacksonPageContent } from '../content/localService';
+import { lakeJacksonDepthContent, lakeJacksonPageContent } from '../content/localService';
 import { siteConfig, ogImageAbsolute } from '../config/siteConfig';
 
 export const LakeJacksonPage: React.FC = () => {
@@ -46,9 +47,23 @@ export const LakeJacksonPage: React.FC = () => {
       "Rapid Cloud Web Architecture",
       "Google Cloud & Firebase Website Deployment",
       "Local SEO & Citation Setup",
+      "Web Design",
       "SAM.gov / UEI / CAGE Code Setup",
       "WOSB & MBE Certification Setup"
     ]
+  };
+
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": lakeJacksonDepthContent.faq.items.map((item) => ({
+      "@type": "Question",
+      "name": item.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": item.answer,
+      },
+    })),
   };
 
   return (
@@ -58,6 +73,7 @@ export const LakeJacksonPage: React.FC = () => {
       county="Brazoria County"
       meta={meta}
       schema={localSchema}
+      extraSchemas={[faqSchema]}
       heroHeadline={
         <>
           {heroHeadlineMain} <span className="text-transparent bg-clip-text bg-gradient-to-r from-cream to-gold">{heroHeadlineHighlight}</span>
@@ -65,6 +81,8 @@ export const LakeJacksonPage: React.FC = () => {
       }
       heroSubheadline={heroSubheadline}
       heroBody={heroBody}
-    />
+    >
+      <LakeJacksonDepth />
+    </LocalServicePage>
   );
 };
