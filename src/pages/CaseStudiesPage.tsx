@@ -111,7 +111,7 @@ export const CaseStudiesPage: React.FC = () => {
               {index > 0 && (
                 <div className="border-t border-gold/15 pt-14 md:pt-20" aria-hidden="true" />
               )}
-              <StudyLayout study={study} />
+              <StudyLayout study={study} priority={index === 0} />
             </article>
           ))}
         </div>

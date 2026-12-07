@@ -9,7 +9,10 @@ function PillarIcon() {
 }
 
 /** Full case study composition — portfolio depth for /case-studies + optional home flagship. */
-export const StudyLayout: React.FC<{ study: CaseStudyItem }> = ({ study }) => (
+export const StudyLayout: React.FC<{ study: CaseStudyItem; priority?: boolean }> = ({
+  study,
+  priority = false,
+}) => (
   <Card className="border border-gold/30 bg-navy/30 relative overflow-hidden">
     <div className="absolute top-0 right-0 w-72 h-72 bg-gold/[0.06] rounded-full pointer-events-none" aria-hidden="true" />
 
@@ -21,7 +24,12 @@ export const StudyLayout: React.FC<{ study: CaseStudyItem }> = ({ study }) => (
         className="block border border-gold/20 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
         aria-label={`${study.ctaLabel}: ${study.client}`}
       >
-        <CaseStudyScreenshot shots={study.screenshots} variant="desktop" loading="lazy" />
+        <CaseStudyScreenshot
+          shots={study.screenshots}
+          variant="desktop"
+          loading={priority ? 'eager' : 'lazy'}
+          fetchPriority={priority ? 'high' : 'auto'}
+        />
       </a>
       <p className="text-[11px] text-cream/55 font-sans">
         Live homepage capture ·{' '}

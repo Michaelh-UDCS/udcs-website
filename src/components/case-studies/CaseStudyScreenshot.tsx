@@ -8,40 +8,56 @@ interface Props {
   variant?: Variant;
   /** Prefer eager only for a true above-fold LCP candidate; default lazy. */
   loading?: 'lazy' | 'eager';
+  /** Set on the first above-fold desktop capture so LCP discovery is not delayed. */
+  fetchPriority?: 'high' | 'low' | 'auto';
   className?: string;
-  /** Wrapper aspect; defaults match capture ratios. */
-  aspectClassName?: string;
 }
 
 /**
  * Real public-site ATF capture — AVIF/WebP with explicit dimensions (no CLS).
+ * Geometry uses inline styles so async Tailwind cannot expand-then-collapse the box.
  * Never invent UI; only ship captured live homepage frames.
  */
 export const CaseStudyScreenshot: React.FC<Props> = ({
   shots,
   variant = 'desktop',
   loading = 'lazy',
+  fetchPriority = 'auto',
   className = '',
-  aspectClassName,
 }) => {
   const shot = shots[variant];
-  const aspect =
-    aspectClassName ??
-    (variant === 'desktop' ? 'aspect-[8/5]' : 'aspect-[375/812]');
 
   return (
-    <picture className={`block overflow-hidden bg-charcoal-950 ${className}`}>
-      <source srcSet={shot.avif} type="image/avif" />
-      <source srcSet={shot.webp} type="image/webp" />
-      <img
-        src={shot.webp}
-        alt={shot.alt}
-        width={shot.width}
-        height={shot.height}
-        loading={loading}
-        decoding="async"
-        className={`w-full h-auto object-cover object-top ${aspect}`}
-      />
-    </picture>
+    <div
+      className={`bg-charcoal-950 ${className}`}
+      style={{
+        position: 'relative',
+        width: '100%',
+        overflow: 'hidden',
+        aspectRatio: `${shot.width} / ${shot.height}`,
+      }}
+    >
+      <picture>
+        <source srcSet={shot.avif} type="image/avif" />
+        <source srcSet={shot.webp} type="image/webp" />
+        <img
+          src={shot.webp}
+          alt={shot.alt}
+          width={shot.width}
+          height={shot.height}
+          loading={loading}
+          fetchPriority={fetchPriority}
+          decoding={loading === 'eager' ? 'sync' : 'async'}
+          style={{
+            position: 'absolute',
+            inset: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            objectPosition: 'top',
+          }}
+        />
+      </picture>
+    </div>
   );
 };
