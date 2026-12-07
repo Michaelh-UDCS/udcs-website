@@ -43,11 +43,59 @@ export const StudyLayout: React.FC<{ study: CaseStudyItem; priority?: boolean }>
         </a>
       </p>
 
-      <div className="max-w-[220px] md:max-w-[180px] border border-gold/20 bg-charcoal-950/50 p-2">
-        <CaseStudyScreenshot shots={study.screenshots} variant="mobile" loading="lazy" />
-        <p className="mt-2 text-[10px] text-cream/50 font-sans text-center uppercase tracking-wider">
-          Mobile ATF
-        </p>
+      <div className="flex flex-wrap items-start gap-4">
+        <div className="max-w-[220px] md:max-w-[180px] border border-gold/20 bg-charcoal-950/50 p-2">
+          <CaseStudyScreenshot shots={study.screenshots} variant="mobile" loading="lazy" />
+          <p className="mt-2 text-[10px] text-cream/50 font-sans text-center uppercase tracking-wider">
+            Mobile ATF
+          </p>
+        </div>
+
+        {study.featureShot && (
+          <div className="flex-1 min-w-[220px] max-w-xl border border-gold/20 bg-charcoal-950/50 overflow-hidden">
+            <a
+              href={study.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              aria-label={`${study.featureShot.caption}: ${study.client}`}
+            >
+              <div
+                className="bg-charcoal-950"
+                style={{
+                  position: 'relative',
+                  width: '100%',
+                  overflow: 'hidden',
+                  aspectRatio: `${study.featureShot.width} / ${study.featureShot.height}`,
+                }}
+              >
+                <picture>
+                  <source srcSet={study.featureShot.avif} type="image/avif" />
+                  <source srcSet={study.featureShot.webp} type="image/webp" />
+                  <img
+                    src={study.featureShot.webp}
+                    alt={study.featureShot.alt}
+                    width={study.featureShot.width}
+                    height={study.featureShot.height}
+                    loading="lazy"
+                    decoding="async"
+                    style={{
+                      position: 'absolute',
+                      inset: 0,
+                      width: '100%',
+                      height: '100%',
+                      objectFit: 'cover',
+                      objectPosition: 'top',
+                    }}
+                  />
+                </picture>
+              </div>
+            </a>
+            <p className="px-3 py-2 text-[10px] text-cream/50 font-sans uppercase tracking-wider">
+              {study.featureShot.caption}
+            </p>
+          </div>
+        )}
       </div>
     </div>
 
@@ -144,8 +192,19 @@ export const StudyLayout: React.FC<{ study: CaseStudyItem; priority?: boolean }>
           ))}
         </div>
 
-        <div className="bg-navy/40 p-4 border border-gold/10 text-center mt-auto">
-          <p className="text-xs text-cream/70 italic">&ldquo;{study.quote}&rdquo;</p>
+        <div className="bg-navy/40 p-4 border border-gold/10 mt-auto">
+          <p
+            className={`text-xs text-cream/70 italic leading-relaxed ${
+              study.quoteAttribution ? 'text-left' : 'text-center'
+            }`}
+          >
+            &ldquo;{study.quote}&rdquo;
+          </p>
+          {study.quoteAttribution && (
+            <p className="mt-3 text-[10px] text-cream/55 font-sans not-italic tracking-wide">
+              — {study.quoteAttribution}
+            </p>
+          )}
         </div>
       </div>
     </div>

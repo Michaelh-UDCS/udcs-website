@@ -22,7 +22,7 @@ export const routeMeta: Record<string, RouteMeta> = {
   '/case-studies': {
     title: 'Case Studies | Client-Owned Cloud Websites | Universal Dynamic',
     description:
-      'Real Universal Dynamic launches—Iron Prairie, The Barbershop by Mike, Max Press—self-hosted Google Cloud sites with Day-1 ownership in Texas.',
+      'Real Universal Dynamic launches—Iron Prairie, The Barbershop by Mike, Max Press, Legacy Notary—owner-controlled Texas sites with Day-1 ownership.',
     canonical: 'https://universal-dynamic.com/case-studies',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },

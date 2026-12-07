@@ -245,6 +245,21 @@ export const lakeJacksonDepthContent: LakeJacksonDepthContent = {
           alt: "Above-the-fold screenshot of the live Max Press Foundation Repair LLC homepage at maxpressfoundationrepair.com",
         },
       },
+      {
+        client: "Legacy Notary Public",
+        location: "Lake Jackson, TX",
+        blurb:
+          "Lake Jackson mobile-notary launch with an Instant Fee & Travel Calculator from Buc-ee’s Lake Jackson, Square booking, and client-owned GitHub Pages—$0 monthly agency retainer.",
+        href: "https://legacynotarypublic.com/",
+        linkLabel: "Visit live site",
+        screenshot: {
+          webp: "/case-studies/legacy-notary-desktop.webp",
+          avif: "/case-studies/legacy-notary-desktop.avif",
+          width: 1200,
+          height: 750,
+          alt: "Above-the-fold screenshot of the live Legacy Notary Public homepage at legacynotarypublic.com",
+        },
+      },
     ],
     caseStudiesHref: "/case-studies",
     caseStudiesLabel: "See all case studies",

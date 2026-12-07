@@ -33,7 +33,12 @@ export interface CaseStudyItem {
   capabilitiesHeading: string;
   capabilitiesDescription: string;
   details: { label: string; value: string; isHighlight?: boolean; isLive?: boolean }[];
+  /** Pull-quote body — factual process line or verbatim public client review (never invent). */
   quote: string;
+  /** Optional attribution when quote is a real public review (UI only — no Review schema). */
+  quoteAttribution?: string;
+  /** Optional real inner-page / feature capture (e.g. calculator) beyond ATF pair. */
+  featureShot?: CaseStudyShot & { caption: string };
 }
 
 const DESKTOP = { width: 1200, height: 750 } as const;
@@ -74,7 +79,7 @@ export const caseStudiesContent = {
   homeBadge: "Proven Launch Model",
   homeHeading: "Client Sites We Built",
   homeSubhead:
-    "Live public sites transferred to the owners on Google Cloud—fabrication, local retail, and home services. Screenshots are real above-the-fold captures.",
+    "Live public sites transferred to the owners—fabrication, local retail, home services, and mobile notary. Screenshots are real above-the-fold captures.",
   viewAllLabel: "View All Case Studies",
   viewAllHref: "/case-studies",
   homeConsultLabel: "Schedule a Consultation",
@@ -83,17 +88,17 @@ export const caseStudiesContent = {
   pageBadge: "Client Work",
   pageHeading: "Case Studies",
   pageSubhead:
-    "Universal Dynamic Consulting Services LLC launches self-hosted Google Cloud websites for Texas businesses—each transferred to the owner with $0 monthly agency retainers. Fabrication, local retail, and home services.",
+    "Universal Dynamic Consulting Services LLC launches owner-controlled websites for Texas businesses—each transferred with $0 monthly agency retainers. Fabrication, local retail, home services, and mobile notary.",
   pageCtaLead: "Ready for the same ownership model?",
   pageCtaLabel: "Start Your Consultation",
   pageCtaHref: "/contact",
   supportingHeading: "More Client Launches",
   supportingSubhead:
-    "Same ownership model—different verticals. Retail checkout, booking, and home-services lead generation, all on infrastructure the client controls.",
+    "Same ownership model—different verticals. Retail checkout, booking, home-services lead generation, and mobile-notary tools—all on infrastructure the client controls.",
   badge: "Proven Launch Model",
   heading: "Client Case Studies",
   subhead:
-    "Self-hosted Google Cloud launches across fabrication, local retail, and home services—each site transferred to the owner with $0 monthly agency retainers.",
+    "Owner-controlled launches across fabrication, local retail, home services, and mobile notary—each site transferred with $0 monthly agency retainers.",
   studies: [
     {
       id: "iron-prairie",
@@ -254,6 +259,70 @@ export const caseStudiesContent = {
       ],
       quote:
         "Tony moved Max Press from a $500+/month confined package and an outdated site onto client-owned Google Cloud—gaining the ability to host and manage the presence himself, without a middleman or permission gates.",
+    },
+    {
+      id: "legacy-notary",
+      eyebrow: "Lake Jackson Mobile Notary",
+      tags: ["Instant Fee Calculator", "Client-Owned Site"],
+      client: "Legacy Notary Public",
+      location: "Lake Jackson, TX",
+      description:
+        "Universal Dynamic built Legacy Notary Public for Jeannie Hernandez—a Lake Jackson commissioned Texas mobile notary serving Brazoria, Matagorda, Galveston, and Harris Counties. The live site centers on an Instant Fee & Travel Calculator that quotes statutory Texas notary fees plus transparent mileage from Buc-ee’s Lake Jackson, then hands off to Square booking or an SMS quote—without inventing metrics or street-address NAP.",
+      pillars: [
+        {
+          title: "Instant Fee & Travel Calculator",
+          subtitle:
+            "Destination presets, signature counts, after-hours and add-ons—live estimate before booking.",
+        },
+        {
+          title: "Client-Owned Live Presence",
+          subtitle:
+            "React site under the client’s GitHub Pages ownership—no monthly agency retainer.",
+        },
+      ],
+      deliverablesTitle: "Key Project Deliverables:",
+      deliverables: [
+        "Instant Fee & Travel Calculator",
+        "Transparent Pricing Sheet (TX statute + travel)",
+        "Four-County Service Area Matrix",
+        "Square Appointment Booking Link",
+        "SMS Quote Handoff from Calculator",
+        "LocalBusiness / Notary Schema (client site)",
+        "Client-Owned GitHub Pages Deploy",
+      ],
+      liveUrl: "https://legacynotarypublic.com/",
+      ctaLabel: "Visit live site",
+      screenshots: shots(
+        "legacy-notary",
+        "Legacy Notary Public",
+        "legacynotarypublic.com",
+      ),
+      featureShot: {
+        webp: "/case-studies/legacy-notary-calculator.webp",
+        avif: "/case-studies/legacy-notary-calculator.avif",
+        width: 1200,
+        height: 750,
+        alt: "Live Instant Fee & Travel Calculator on legacynotarypublic.com showing Buc-ee’s Lake Jackson origin, service options, and estimate summary",
+        caption: "Live calculator capture · Instant Fee & Travel Calculator",
+      },
+      homeTeaser:
+        "Lake Jackson mobile-notary site with an Instant Fee & Travel Calculator from Buc-ee’s Lake Jackson—client-owned, $0 monthly agency retainer.",
+      capabilitiesTitle: "Tooling Focus",
+      capabilitiesHeading: "Transparent Mobile-Notary Quotes",
+      capabilitiesDescription:
+        "Visitors pick a destination (or city preset), set signatures and add-ons, and see travel plus notary fees before they book or text Jeannie—built so pricing stays clear and the appointment path stays short.",
+      details: [
+        { label: "Client Location:", value: "Lake Jackson, TX" },
+        { label: "Infrastructure:", value: "Client-Owned GitHub Pages" },
+        { label: "Signature Tool:", value: "Fee & Travel Calculator" },
+        { label: "Booking:", value: "Square Appointments" },
+        { label: "Hosting Retainer:", value: "$0 / Month (Client Owned)", isHighlight: true },
+        { label: "Status:", value: "Live & Operational", isLive: true },
+      ],
+      quote:
+        "I had an absolutely amazing experience with Universal Dynamic Consulting Services! They created my Legacy Notary Public website and brought my vision to life in a way that honestly exceeded my expectations. They understood exactly what I was looking for, added their own expertise and creativity, and made the finished product even better than I had envisioned. The turnaround time was quick, communication was great, and the attention to detail was outstanding. The website looks professional, polished, and truly represents the vision I had for my business. And the value is absolutely unbeatable! I was incredibly impressed with the quality of work and the level of service provided. I would highly recommend Universal Dynamic Consulting Services to anyone looking for someone who can take an idea and turn it into something professional, polished, and impressive. Thank you for bringing Legacy Notary Public to life! I couldn’t be happier with how it turned out!",
+      quoteAttribution:
+        "Jeannie Hernandez, Legacy Notary Public — Google review of Universal Dynamic Consulting Services LLC",
     },
   ] as CaseStudyItem[],
 };
