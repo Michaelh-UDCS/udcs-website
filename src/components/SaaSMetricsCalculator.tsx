@@ -105,6 +105,7 @@ export const SaaSMetricsCalculator: React.FC = () => {
             key={preset.label}
             type="button"
             data-calc-preset={preset.amount}
+            aria-pressed={defaultFee === preset.amount}
             className={`px-4 py-2 min-h-11 text-xs font-semibold uppercase tracking-wider transition-all border cursor-pointer focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none ${
               defaultFee === preset.amount
                 ? 'bg-gold text-charcoal-950 border-gold'

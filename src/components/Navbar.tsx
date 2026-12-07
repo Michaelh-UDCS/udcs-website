@@ -50,7 +50,7 @@ export const Navbar: React.FC = () => {
         {/* Mobile menu — native label only (role=button breaks agentic a11y tree) */}
         <label
           htmlFor="nav-toggle"
-          className="lg:hidden text-cream p-2 cursor-pointer select-none rounded-sm block peer-focus-visible:ring-1 peer-focus-visible:ring-gold"
+          className="lg:hidden text-cream inline-flex items-center justify-center min-w-11 min-h-11 cursor-pointer select-none rounded-sm peer-focus-visible:ring-1 peer-focus-visible:ring-gold"
         >
           <span className="sr-only">Toggle navigation menu</span>
           <Menu strokeWidth={1.5} className="w-6 h-6 nav-icon-menu block text-cream hover:text-gold transition-colors" aria-hidden="true" />

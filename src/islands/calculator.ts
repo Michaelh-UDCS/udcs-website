@@ -56,9 +56,11 @@ function initCalculator() {
       if (btnVal === n) {
         btn.classList.add('bg-gold', 'text-charcoal-950', 'border-gold');
         btn.classList.remove('bg-navy/40', 'text-cream/80', 'text-cream/70', 'border-gold/20', 'border-gold/30');
+        btn.setAttribute('aria-pressed', 'true');
       } else {
         btn.classList.remove('bg-gold', 'text-charcoal-950', 'border-gold');
         btn.classList.add('bg-navy/40', 'text-cream/80', 'border-gold/30');
+        btn.setAttribute('aria-pressed', 'false');
       }
     });
 

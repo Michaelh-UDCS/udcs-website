@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
               <p className="text-[11px] text-cream/70 pt-1">{serviceAreaNote}</p>
             </address>
 
-            <p className="text-cream/60 text-[11px] mt-5 font-sans tracking-wide">
+            <p className="text-cream/70 text-[11px] mt-5 font-sans tracking-wide">
               <time dateTime={updatedAtIso}>{updatedLabel}</time>
             </p>
             <p className="text-cream/70 text-[10px] mt-3 font-sans uppercase tracking-[0.2em]">
@@ -50,14 +50,14 @@ export const Footer: React.FC = () => {
           </div>
 
           <div className="flex flex-col md:flex-row items-start md:items-center gap-8">
-            {/* Social Media Links */}
-            <div className="flex items-center gap-5 text-cream/70">
+            {/* Social Media Links — 44×44 tap floors (mobile) */}
+            <div className="flex items-center gap-1 text-cream/80">
               <a 
                 href={socialLinks.linkedin} 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 aria-label="Michael Huerta on LinkedIn"
-                className="hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
+                className="inline-flex items-center justify-center min-w-11 min-h-11 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
               >
                 <Linkedin size={18} aria-hidden="true" />
               </a>
@@ -66,7 +66,7 @@ export const Footer: React.FC = () => {
                 target="_blank" 
                 rel="noopener noreferrer" 
                 aria-label="X / Twitter"
-                className="hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
+                className="inline-flex items-center justify-center min-w-11 min-h-11 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
               >
                 <Twitter size={18} aria-hidden="true" />
               </a>
@@ -75,7 +75,7 @@ export const Footer: React.FC = () => {
                 target="_blank" 
                 rel="noopener noreferrer" 
                 aria-label="Facebook"
-                className="hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
+                className="inline-flex items-center justify-center min-w-11 min-h-11 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
               >
                 <Facebook size={18} aria-hidden="true" />
               </a>
@@ -85,7 +85,7 @@ export const Footer: React.FC = () => {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="YouTube"
-                  className="hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
+                  className="inline-flex items-center justify-center min-w-11 min-h-11 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
                 >
                   <Youtube size={18} aria-hidden="true" />
                 </a>
@@ -93,13 +93,13 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Company / Legal Links */}
-            <div className="flex flex-wrap gap-x-8 gap-y-4 text-[10px] font-bold uppercase tracking-[0.2em] text-cream/70 font-sans">
+            <div className="flex flex-wrap gap-x-6 gap-y-2 text-[10px] font-bold uppercase tracking-[0.2em] text-cream/80 font-sans">
               {legalLinks.map((link, idx) =>
                 link.isExternal ? (
                   <a
                     key={idx}
                     href={link.href}
-                    className="hover:text-gold transition-all duration-300 hover:translate-x-1 inline-block focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
+                    className="inline-flex items-center min-h-11 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
                   >
                     {link.name}
                   </a>
@@ -107,7 +107,7 @@ export const Footer: React.FC = () => {
                   <Link
                     key={idx}
                     to={link.href}
-                    className="hover:text-gold transition-all duration-300 hover:translate-x-1 inline-block focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
+                    className="inline-flex items-center min-h-11 hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
                   >
                     {link.name}
                   </Link>
