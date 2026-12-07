@@ -77,7 +77,8 @@ const social: SiteSocial = {
   linkedin: "https://www.linkedin.com/in/michael-huerta-6240189a/",
   twitter: "https://x.com/UniversalDynLLC",
   facebook: "https://www.facebook.com/UniversalDynamicLLC",
-  youtube: "https://www.youtube.com/@UniversalDynamic",
+  // Empty until a public channel exists — @UniversalDynamic returned HTTP 404 (2026-12-07 audit).
+  youtube: "",
 };
 
 export const siteConfig: SiteConfig = {
@@ -133,12 +134,11 @@ export const siteConfig: SiteConfig = {
 
   social,
 
-  // Confirmed public profiles only — GBP claimed, Apple / Bing queued.
+  // Confirmed public profiles only — GBP claimed; Apple / Bing / YouTube queued.
   sameAs: [
     social.linkedin,
     social.twitter,
     social.facebook,
-    social.youtube,
     "https://www.google.com/maps?cid=105280992748935528",
   ],
 

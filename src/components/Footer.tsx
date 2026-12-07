@@ -79,15 +79,17 @@ export const Footer: React.FC = () => {
               >
                 <Facebook size={18} aria-hidden="true" />
               </a>
-              <a 
-                href={socialLinks.youtube} 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                aria-label="YouTube"
-                className="hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
-              >
-                <Youtube size={18} aria-hidden="true" />
-              </a>
+              {socialLinks.youtube ? (
+                <a
+                  href={socialLinks.youtube}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube"
+                  className="hover:text-gold transition-colors duration-300 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none p-1"
+                >
+                  <Youtube size={18} aria-hidden="true" />
+                </a>
+              ) : null}
             </div>
 
             {/* Company / Legal Links */}
