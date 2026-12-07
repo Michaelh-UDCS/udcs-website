@@ -41,7 +41,7 @@ const server = http.createServer((req, res) => {
     let data = fs.readFileSync(actualPath);
     const headers = {
       'Content-Type': mimeTypes[ext] || 'text/plain',
-      'Strict-Transport-Security': 'max-age=63072000; includeSubDomains',
+      'Strict-Transport-Security': 'max-age=63072000; includeSubDomains; preload',
       'X-Content-Type-Options': 'nosniff',
       'X-Frame-Options': 'DENY',
       'Referrer-Policy': 'strict-origin-when-cross-origin',
