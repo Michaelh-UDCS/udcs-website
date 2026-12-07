@@ -10,6 +10,7 @@ import { CaseStudiesPage } from './pages/CaseStudiesPage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { TermsOfServicePage } from './pages/TermsOfServicePage';
 import { LakeJacksonPage } from './pages/LakeJacksonPage';
+import { BrazoriaCountyPage } from './pages/BrazoriaCountyPage';
 import { GoogleWorkspaceStartupsPage } from './pages/GoogleWorkspaceStartupsPage';
 import { LocalSeoTexasSabPage } from './pages/LocalSeoTexasSabPage';
 import { ModeASsgFirebasePage } from './pages/ModeASsgFirebasePage';
@@ -66,6 +67,10 @@ export const routes: RouteRecord[] = [
       {
         path: 'services/lake-jackson-tx',
         element: <LakeJacksonPage />,
+      },
+      {
+        path: 'services/brazoria-county-tx',
+        element: <BrazoriaCountyPage />,
       },
       {
         path: 'guides/google-workspace-for-startups',

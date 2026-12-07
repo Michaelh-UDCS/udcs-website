@@ -12,13 +12,6 @@ export interface LocalServiceContent {
   mapBodyTemplate: string;
 }
 
-export interface LakeJacksonPageContent {
-  heroHeadlineMain: string;
-  heroHeadlineHighlight: string;
-  heroSubheadline: string;
-  heroBody: string;
-}
-
 export interface LakeJacksonFaqItem {
   question: string;
   answer: string;
@@ -100,12 +93,24 @@ export const localServiceContent: LocalServiceContent = {
     "We are a local business dedicated to helping entrepreneurs in {county} with local SEO, self-hosted websites, and Texas business setup. Contact us today for a free consultation.",
 };
 
+export interface LakeJacksonPageContent {
+  heroHeadlineMain: string;
+  heroHeadlineHighlight: string;
+  heroSubheadline: string;
+  /** Short ATF copy — keeps the primary CTA above the fold on mobile. */
+  heroBody: string;
+  /** Longer GEO context shown below the CTA. */
+  heroBodyExtended: string;
+}
+
 export const lakeJacksonPageContent: LakeJacksonPageContent = {
   heroHeadlineMain: "Web Design & Local SEO in",
   heroHeadlineHighlight: "Lake Jackson, TX",
   heroSubheadline: "Self-hosted sites, local SEO, and Texas setup for 77566.",
   heroBody:
-    "Universal Dynamic Consulting Services LLC helps Lake Jackson and Brazoria County businesses with local SEO, self-hosted Google Cloud websites, and Texas SOS / SAM.gov setup when needed. Day-1 ownership, $0 monthly agency fees — serving 77566, Clute, Freeport, Angleton, and nearby cities.",
+    "Self-hosted Google Cloud websites and local SEO for Lake Jackson and Brazoria County—Day-1 ownership, $0 monthly agency fees.",
+  heroBodyExtended:
+    "Universal Dynamic Consulting Services LLC helps 77566 owners with on-page local SEO, Google Business Profile alignment, and Texas SOS / SAM.gov setup when needed. Serving Lake Jackson, Clute, Freeport, Angleton, and nearby Brazoria County cities—not a national near-me template.",
 };
 
 /** Depth sections for /services/lake-jackson-tx — URL frozen; service-area NAP (no street). */
@@ -113,29 +118,33 @@ export const lakeJacksonDepthContent: LakeJacksonDepthContent = {
   webDesign: {
     badge: "Web Design",
     heading: "Websites built for Lake Jackson owners",
-    body: "Self-hosted Google Cloud sites for Brazoria County shops, fabricators, and local services—fast loads, Day-1 admin ownership, and $0 monthly agency retainers.",
+    body: "Self-hosted Google Cloud sites for Brazoria County shops, fabricators, and local services—fast loads, Day-1 admin ownership, and $0 monthly agency retainers. We design for how Lake Jackson customers actually search and book: clear offers, mobile-first layouts, and pages that stay editable after handoff.",
     points: [
       "Custom React redesigns launched on Google Firebase with client-owned hosting",
       "Migration off subscription platforms and vendor-locked CMS packages",
       "Google Workspace business email and plain-English owner training",
       "Mobile-first layouts that match how 77566 customers actually search",
+      "Core Web Vitals-minded builds (LCP/INP/CLS) so local pages stay fast after launch",
+      "Handoff checklist: DNS, admin accounts, and edit walkthroughs on your device",
     ],
   },
   localSeo: {
     badge: "Local SEO",
     heading: "Local SEO & Maps visibility for 77566",
-    body: "We align your site, Google Business Profile, and citations so Lake Jackson searches for web design, local SEO, and your trade can find you—not a national near-me wall.",
+    body: "We align your site, Google Business Profile, and citations so Lake Jackson searches for web design, local SEO, and your trade can find you—not a national near-me wall. Service-area NAP stays city-level (Lake Jackson, TX 77566)—no invented street storefront.",
     points: [
       "On-page titles, service copy, and schema tuned to Lake Jackson / Brazoria intent",
       "Google Business Profile categories, services, and posts that match what you sell",
       "NAP consistency across the site and core local listings",
       "Citation cleanup so Maps and organic reinforce the same Lake Jackson entity",
+      "Internal links from home, guides, and the Brazoria County hub into this page",
+      "FAQ answers that match real owner questions (cost, ownership, filings optional)",
     ],
   },
   whoWeServe: {
     badge: "Service Area",
     heading: "Who we serve around Lake Jackson",
-    body: "Primary focus is Lake Jackson, TX 77566 and nearby Brazoria County cities. We also support Greater Houston businesses that want the same ownership model—without pretending every city is our storefront.",
+    body: "Primary focus is Lake Jackson, TX 77566 and nearby Brazoria County cities. County-wide context lives on our Brazoria County hub; this page stays Lake Jackson–specific. We also support Greater Houston businesses that want the same ownership model—without thin doorway pages for every city name.",
     cities: [
       "Lake Jackson",
       "Clute",

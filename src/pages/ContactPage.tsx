@@ -74,7 +74,11 @@ export const ContactPage: React.FC = () => {
       </Head>
 
       <div className="container mx-auto px-6 md:px-12 max-w-5xl">
-        <BreadcrumbNav className="mb-10" items={[{ name: 'Contact' }]} />
+        <BreadcrumbNav
+          className="mb-10"
+          currentHref={meta.canonical}
+          items={[{ name: 'Contact', href: '/contact' }]}
+        />
 
         {/* Header */}
         <div className="text-center mb-16">

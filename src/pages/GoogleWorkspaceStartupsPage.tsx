@@ -93,7 +93,11 @@ export const GoogleWorkspaceStartupsPage: React.FC = () => {
       <div className="container mx-auto px-6 md:px-12 max-w-5xl">
         <BreadcrumbNav
           className="mb-10"
-          items={[{ name: 'Guides' }, { name: 'Google Workspace for Startups' }]}
+          currentHref={PAGE_PATH}
+          items={[
+            { name: 'Guides', href: PAGE_PATH },
+            { name: 'Google Workspace for Startups', href: PAGE_PATH },
+          ]}
         />
 
         <aside

@@ -14,14 +14,24 @@ export interface BreadcrumbItem {
 interface BreadcrumbNavProps {
   items: BreadcrumbItem[];
   className?: string;
+  /**
+   * Canonical URL (absolute or site-relative) for the current page.
+   * Ensures the last BreadcrumbList ListItem always has an `item` URL.
+   */
+  currentHref?: string;
 }
 
 function absoluteUrl(href: string): string {
+  if (href.startsWith('http://') || href.startsWith('https://')) return href;
   if (href === '/') return `${SITE_ORIGIN}/`;
   return `${SITE_ORIGIN}${href.startsWith('/') ? href : `/${href}`}`;
 }
 
-export const BreadcrumbNav: React.FC<BreadcrumbNavProps> = ({ items, className = '' }) => {
+export const BreadcrumbNav: React.FC<BreadcrumbNavProps> = ({
+  items,
+  className = '',
+  currentHref,
+}) => {
   const crumbs: BreadcrumbItem[] =
     items[0]?.name === 'Home'
       ? [{ name: 'Home', href: items[0].href ?? '/' }, ...items.slice(1)]
@@ -31,13 +41,15 @@ export const BreadcrumbNav: React.FC<BreadcrumbNavProps> = ({ items, className =
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: crumbs.map((item, index) => {
+      const isLast = index === crumbs.length - 1;
+      const href = item.href ?? (isLast ? currentHref : undefined);
       const entry: Record<string, unknown> = {
         '@type': 'ListItem',
         position: index + 1,
         name: item.name,
       };
-      if (item.href) {
-        entry.item = absoluteUrl(item.href);
+      if (href) {
+        entry.item = absoluteUrl(href);
       }
       return entry;
     }),

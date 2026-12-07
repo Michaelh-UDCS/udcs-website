@@ -77,7 +77,11 @@ export const CaseStudiesPage: React.FC = () => {
       )}
 
       <div className="container mx-auto px-6 md:px-12 max-w-6xl">
-        <BreadcrumbNav className="mb-10" items={[{ name: 'Case Studies' }]} />
+        <BreadcrumbNav
+          className="mb-10"
+          currentHref={meta.canonical}
+          items={[{ name: 'Case Studies', href: '/case-studies' }]}
+        />
 
         <header className="text-center mb-16 md:mb-20">
           <span className="inline-block py-1.5 px-6 border border-gold/30 bg-navy/30 text-gold text-[10px] font-bold tracking-[0.3em] uppercase mb-6">
