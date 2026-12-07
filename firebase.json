@@ -3,10 +3,43 @@
     "site": "universal-dynamic-website",
     "public": "dist",
     "cleanUrls": true,
+    "trailingSlash": false,
     "ignore": [
       "firebase.json",
       "**/.*",
       "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "/lake-jackson",
+        "destination": "/services/lake-jackson-tx",
+        "type": 301
+      },
+      {
+        "source": "/lake-jackson-tx",
+        "destination": "/services/lake-jackson-tx",
+        "type": 301
+      },
+      {
+        "source": "/services/lake-jackson",
+        "destination": "/services/lake-jackson-tx",
+        "type": 301
+      },
+      {
+        "source": "/web-design",
+        "destination": "/services/lake-jackson-tx",
+        "type": 301
+      },
+      {
+        "source": "/seo",
+        "destination": "/services/lake-jackson-tx",
+        "type": 301
+      },
+      {
+        "source": "/local-seo",
+        "destination": "/services/lake-jackson-tx",
+        "type": 301
+      }
     ],
     "headers": [
       {
