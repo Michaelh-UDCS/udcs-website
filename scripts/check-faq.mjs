@@ -6,6 +6,7 @@ const htmlFiles = [
   'dist/guides/local-seo-texas-service-area.html',
   'dist/guides/mode-a-ssg-firebase-hosting.html',
   'dist/services/lake-jackson-tx.html',
+  'dist/services/brazoria-county-tx.html',
 ];
 
 function extractFaqSchema(html, label) {

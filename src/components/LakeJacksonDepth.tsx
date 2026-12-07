@@ -52,8 +52,17 @@ export const LakeJacksonDepth: React.FC = () => {
           <p className="text-gold font-bold tracking-widest uppercase text-sm mb-2">{whoWeServe.badge}</p>
           <h2 className="text-3xl md:text-5xl font-display font-bold text-cream mb-6">{whoWeServe.heading}</h2>
           <p className="text-cream/70 text-lg font-light leading-relaxed mb-8">{whoWeServe.body}</p>
-          <p className="text-cream/80 text-base font-light leading-relaxed">
+          <p className="text-cream/80 text-base font-light leading-relaxed mb-6">
             {whoWeServe.cities.join(' · ')}
+          </p>
+          <p className="text-cream/75 text-sm font-light">
+            County-wide context:{' '}
+            <Link
+              to="/services/brazoria-county-tx"
+              className="text-gold underline hover:text-gold/80 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            >
+              Brazoria County web design &amp; local SEO
+            </Link>
           </p>
         </div>
       </Section>

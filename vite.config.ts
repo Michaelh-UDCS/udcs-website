@@ -86,7 +86,13 @@ export default defineConfig(({ mode, isSsrBuild }) => {
 
         // 5. Inject island scripts
         const isCalcRoute = route === '/' || route === '';
-        const stickyScript = isCalcRoute ? `<script type="module" defer src="/${stickyCtaFile}"></script>` : '';
+        const needsStickyCta =
+          isCalcRoute ||
+          route.includes('lake-jackson-tx') ||
+          route.includes('brazoria-county-tx');
+        const stickyScript = needsStickyCta
+          ? `<script type="module" defer src="/${stickyCtaFile}"></script>`
+          : '';
         const islandScripts = `<script type="module" defer src="/${revealFile}"></script><script type="module" defer src="/${heroGlowFile}"></script><script type="module" defer src="/${navFile}"></script><script type="module" defer src="/${analyticsFile}"></script>${isCalcRoute ? `<script type="module" defer src="/${calcFile}"></script>` : ''}${stickyScript}</body>`;
         return cleanHtml.replace('</body>', islandScripts);
       },

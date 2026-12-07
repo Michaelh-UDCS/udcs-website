@@ -60,7 +60,8 @@ export const AboutPage: React.FC = () => {
       <div className="container mx-auto px-6 md:px-12 max-w-5xl">
         <BreadcrumbNav
           className="mb-10"
-          items={[{ name: 'About' }]}
+          currentHref={meta.canonical}
+          items={[{ name: 'About', href: '/about' }]}
         />
 
         {/* Hero */}

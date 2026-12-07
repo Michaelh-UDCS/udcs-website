@@ -14,19 +14,22 @@ export const routeMeta: Record<string, RouteMeta> = {
   },
   '/about': {
     title: 'About Universal Dynamic | Texas Business & Web Consulting',
-    description: 'Meet Michael Huerta, founder of Universal Dynamic in Lake Jackson, TX. More than 25 years in industrial fabrication — from welder and fabricator through scheduling, estimating, sales, and project management. Texas business setup, SAM.gov readiness, and client-owned websites.',
+    description:
+      'Meet Michael Huerta, founder of Universal Dynamic in Lake Jackson, TX—25+ years in fabrication, now shipping client-owned web design and local SEO.',
     canonical: 'https://universal-dynamic.com/about',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },
   '/case-studies': {
     title: 'Case Studies | Client-Owned Cloud Websites | Universal Dynamic',
-    description: 'See Universal Dynamic launches—Iron Prairie, The Barbershop by Mike, and Max Press—self-hosted Google Cloud sites with Day-1 ownership and $0 monthly agency retainers in Texas.',
+    description:
+      'Real Universal Dynamic launches—Iron Prairie, The Barbershop by Mike, Max Press—self-hosted Google Cloud sites with Day-1 ownership in Texas.',
     canonical: 'https://universal-dynamic.com/case-studies',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },
   '/contact': {
     title: 'Contact Universal Dynamic | Free Consult Lake Jackson',
-    description: 'Free consultation on business setup, SAM.gov registration, or a self-hosted website on Google Cloud. Serving Lake Jackson, Brazoria County, and Houston.',
+    description:
+      'Free consult on web design, local SEO, or Texas setup for Lake Jackson and Brazoria County. Self-hosted Google Cloud sites with Day-1 ownership.',
     canonical: 'https://universal-dynamic.com/contact',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },
@@ -53,6 +56,13 @@ export const routeMeta: Record<string, RouteMeta> = {
     description:
       'Self-hosted websites, local SEO, and Texas business setup for Lake Jackson and Brazoria County. Day-1 ownership, $0 monthly agency fees. Serving 77566 and nearby cities.',
     canonical: 'https://universal-dynamic.com/services/lake-jackson-tx',
+    robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+  },
+  '/services/brazoria-county-tx': {
+    title: 'Web Design & Local SEO in Brazoria County, TX | Universal Dynamic',
+    description:
+      'County-wide web design and local SEO from Lake Jackson, TX. Honest Brazoria coverage—no thin city doorways—plus Day-1 site ownership.',
+    canonical: 'https://universal-dynamic.com/services/brazoria-county-tx',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },
   '/guides/google-workspace-for-startups': {

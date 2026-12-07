@@ -23,7 +23,11 @@ export const PrivacyPolicyPage: React.FC = () => {
       </Head>
 
       <div className="container mx-auto px-6 md:px-12 max-w-3xl">
-        <BreadcrumbNav className="mb-10" items={[{ name: 'Privacy Policy' }]} />
+        <BreadcrumbNav
+          className="mb-10"
+          currentHref={meta.canonical}
+          items={[{ name: 'Privacy Policy', href: '/privacy-policy' }]}
+        />
         <article>
           <header className="mb-12">
             <span className="inline-block py-1.5 px-6 border border-gold/30 bg-navy/30 text-gold text-[10px] font-bold tracking-[0.3em] uppercase mb-6">

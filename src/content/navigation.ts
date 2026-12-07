@@ -19,7 +19,7 @@ export const navigationContent: NavigationContent = {
   navLinks: [
     { name: "About", href: "/about" },
     { name: "Ownership", href: "/#comparison" },
-    { name: "Services", href: "/#how-it-works" },
+    { name: "Services", href: "/services/lake-jackson-tx" },
     { name: "Case Studies", href: "/case-studies" },
     { name: "Contact", href: "/contact" },
   ],
