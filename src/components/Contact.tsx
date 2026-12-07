@@ -35,7 +35,8 @@ export const Contact: React.FC = () => {
             <input type="hidden" name="_next" value={thankYouUrl} />
             <input type="hidden" name="_subject" value="New Universal Dynamic Client Inquiry" />
             <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
+            {/* FormSubmit built-in captcha (spam control; honeypot retained below) */}
+            <input type="hidden" name="_captcha" value="true" />
             {/* Anti-spam honeypot (must stay empty) */}
             <input
               type="text"

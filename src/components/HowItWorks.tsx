@@ -15,6 +15,8 @@ export const HowItWorks: React.FC = () => {
     footerNote,
     lakeJacksonHref,
     lakeJacksonLabel,
+    guideHref,
+    guideLabel,
   } = howItWorksContent;
 
   return (
@@ -73,6 +75,13 @@ export const HowItWorks: React.FC = () => {
                 className="text-gold underline hover:text-gold/80 font-medium focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
               >
                 {lakeJacksonLabel}
+              </a>
+              . Read the{' '}
+              <a
+                href={guideHref}
+                className="text-gold underline hover:text-gold/80 font-medium focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              >
+                {guideLabel}
               </a>
               .
             </span>

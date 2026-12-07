@@ -20,6 +20,8 @@ export interface HowItWorksContent {
   footerNote: string;
   lakeJacksonHref: string;
   lakeJacksonLabel: string;
+  guideHref: string;
+  guideLabel: string;
 }
 
 /** Single homepage ritual — replaces Solutions + Handoff overlap. */
@@ -28,7 +30,7 @@ export const howItWorksContent: HowItWorksContent = {
   badge: "How It Works",
   heading: "File. Build. Own.",
   description:
-    "Universal Dynamic Consulting Services LLC launches Texas businesses with optional filings and SAM.gov readiness, builds a self-hosted Google Cloud website, and transfers 100% admin keys on Day 1—with plain-English training, 30 days of founder support, and $0 monthly agency fees.",
+    "Universal Dynamic Consulting Services LLC builds owner-hosted websites and local SEO for Lake Jackson / Brazoria County, with optional Texas filings and SAM.gov readiness—then transfers 100% admin keys on Day 1 with plain-English training, 30 days of founder support, and $0 monthly agency fees.",
   steps: [
     {
       step: "01",
@@ -40,7 +42,7 @@ export const howItWorksContent: HowItWorksContent = {
       step: "02",
       title: "Build",
       description:
-        "Custom React site on your Google Cloud / Firebase project, Workspace email, and migration off subscription platforms—no agency markup on hosting.",
+        "Custom React site on your Google Cloud / Firebase project with local SEO foundations, Workspace email, and migration off subscription platforms—no agency markup on hosting.",
     },
     {
       step: "03",
@@ -52,6 +54,10 @@ export const howItWorksContent: HowItWorksContent = {
   servicesLabel: "What we cover",
   services: [
     {
+      title: "Web design & local SEO",
+      line: "Owner-hosted sites · Maps / GBP hygiene · Lake Jackson / 77566",
+    },
+    {
       title: "Texas filings",
       line: "SOS · EIN · bank & supplier paperwork · WOSB / MBE guidance",
     },
@@ -59,13 +65,11 @@ export const howItWorksContent: HowItWorksContent = {
       title: "Government readiness",
       line: "SAM.gov · UEI · CAGE · HUBZone assistance",
     },
-    {
-      title: "Owned cloud websites",
-      line: "Firebase launch · Workspace email · owner training",
-    },
   ],
   footerNote:
     "Non-technical trade and industrial owners welcome—we wire DNS, SSL, and email deliverability for you.",
   lakeJacksonHref: "/services/lake-jackson-tx",
   lakeJacksonLabel: "Lake Jackson (77566) & Brazoria County",
+  guideHref: "/guides/google-workspace-for-startups",
+  guideLabel: "Google Workspace for startups guide",
 };
