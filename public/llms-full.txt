@@ -83,8 +83,17 @@ Primary and surrounding markets (service-area business; city + ZIP NAP, no publi
 - Brazoria County, TX
 - Greater Houston, TX
 
-Dedicated local landing page:
+Dedicated local landing pages:
 - https://universal-dynamic.com/services/lake-jackson-tx
+- https://universal-dynamic.com/services/brazoria-county-tx
+
+Portfolio proof:
+- https://universal-dynamic.com/case-studies
+
+Authority guides:
+- https://universal-dynamic.com/guides/google-workspace-for-startups
+- https://universal-dynamic.com/guides/local-seo-texas-service-area
+- https://universal-dynamic.com/guides/mode-a-ssg-firebase-hosting
 
 ---
 
@@ -94,6 +103,11 @@ Dedicated local landing page:
 | :--- | :--- |
 | https://universal-dynamic.com/ | Home — services overview & CTA |
 | https://universal-dynamic.com/services/lake-jackson-tx | Local service area page (77566) |
+| https://universal-dynamic.com/services/brazoria-county-tx | Brazoria County hub (no thin doorways) |
+| https://universal-dynamic.com/case-studies | Client-owned launch proof |
+| https://universal-dynamic.com/guides/google-workspace-for-startups | Workspace setup guide |
+| https://universal-dynamic.com/guides/local-seo-texas-service-area | Texas SAB local SEO method |
+| https://universal-dynamic.com/guides/mode-a-ssg-firebase-hosting | Mode A SSG + Firebase Hosting |
 | https://universal-dynamic.com/about | Founder, mission, credentials |
 | https://universal-dynamic.com/contact | Free consultation / contact form |
 | https://universal-dynamic.com/privacy-policy | Privacy policy |
