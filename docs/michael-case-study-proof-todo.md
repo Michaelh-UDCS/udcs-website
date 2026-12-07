@@ -35,6 +35,13 @@
 
 - [x] Desktop ATF → `public/case-studies/max-press-desktop.{webp,avif}`
 - [x] Mobile ATF → `public/case-studies/max-press-mobile.{webp,avif}`
+
+### Legacy Notary Public — `https://legacynotarypublic.com/`
+
+- [x] Desktop ATF → `public/case-studies/legacy-notary-desktop.{webp,avif}`
+- [x] Mobile ATF → `public/case-studies/legacy-notary-mobile.{webp,avif}`
+- [x] Calculator crop → `public/case-studies/legacy-notary-calculator.{webp,avif}`
+- [x] Verbatim Jeannie Hernandez Google review (UDCS GBP) with attribution — UI only, no Review schema
 - [ ] Optional: warning-signs / city route page crop
 - [ ] Optional: Maps listing screenshot **only** if listings are live and client OK
 
