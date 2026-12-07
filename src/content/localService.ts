@@ -23,6 +23,14 @@ export interface LakeJacksonProofItem {
   blurb: string;
   href: string;
   linkLabel: string;
+  /** Optional real ATF screenshot paths (webp + avif) with dimensions for CLS-safe display. */
+  screenshot?: {
+    webp: string;
+    avif: string;
+    width: number;
+    height: number;
+    alt: string;
+  };
 }
 
 export interface LakeJacksonDepthContent {
@@ -199,6 +207,13 @@ export const lakeJacksonDepthContent: LakeJacksonDepthContent = {
           "Replaced a $400+/mo confined package with a client-owned Google Cloud site, booking, product catalog, and Lake Jackson local SEO / NAP setup—plus owner training on Mike’s own device.",
         href: "https://www.thebarbershopbymike.com/",
         linkLabel: "Visit live site",
+        screenshot: {
+          webp: "/case-studies/barbershop-desktop.webp",
+          avif: "/case-studies/barbershop-desktop.avif",
+          width: 1200,
+          height: 750,
+          alt: "Above-the-fold screenshot of the live The Barbershop by Mike homepage at thebarbershopbymike.com",
+        },
       },
       {
         client: "Iron Prairie Fabrication Group LLC",
@@ -207,6 +222,28 @@ export const lakeJacksonDepthContent: LakeJacksonDepthContent = {
           "Texas entity setup through a self-hosted fabrication site with parts catalog, Stripe/ACH checkout, and $0 monthly agency retainers.",
         href: "https://ironprairiefabrication.com/",
         linkLabel: "Visit live site",
+        screenshot: {
+          webp: "/case-studies/iron-prairie-desktop.webp",
+          avif: "/case-studies/iron-prairie-desktop.avif",
+          width: 1200,
+          height: 750,
+          alt: "Above-the-fold screenshot of the live Iron Prairie Fabrication Group LLC homepage at ironprairiefabrication.com",
+        },
+      },
+      {
+        client: "Max Press Foundation Repair LLC",
+        location: "Clute, TX",
+        blurb:
+          "Replaced a $500+/mo confined package with a client-owned foundation-repair authority site—inspection CTAs, warning-sign guide, city routes, and Google / Apple / Bing listings linked.",
+        href: "https://www.maxpressfoundationrepair.com/",
+        linkLabel: "Visit live site",
+        screenshot: {
+          webp: "/case-studies/max-press-desktop.webp",
+          avif: "/case-studies/max-press-desktop.avif",
+          width: 1200,
+          height: 750,
+          alt: "Above-the-fold screenshot of the live Max Press Foundation Repair LLC homepage at maxpressfoundationrepair.com",
+        },
       },
     ],
     caseStudiesHref: "/case-studies",

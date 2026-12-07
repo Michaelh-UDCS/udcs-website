@@ -2,6 +2,7 @@ import React from 'react';
 import { Card } from '../ui/Card';
 import { ExternalLink } from 'lucide-react';
 import type { CaseStudyItem } from '../../content/caseStudies';
+import { CaseStudyScreenshot } from './CaseStudyScreenshot';
 
 function PillarIcon() {
   return <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-gold shrink-0" aria-hidden="true" />;
@@ -11,6 +12,36 @@ function PillarIcon() {
 export const StudyLayout: React.FC<{ study: CaseStudyItem }> = ({ study }) => (
   <Card className="border border-gold/30 bg-navy/30 relative overflow-hidden">
     <div className="absolute top-0 right-0 w-72 h-72 bg-gold/[0.06] rounded-full pointer-events-none" aria-hidden="true" />
+
+    <div className="mb-8 space-y-3">
+      <a
+        href={study.liveUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block border border-gold/20 focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+        aria-label={`${study.ctaLabel}: ${study.client}`}
+      >
+        <CaseStudyScreenshot shots={study.screenshots} variant="desktop" loading="lazy" />
+      </a>
+      <p className="text-[11px] text-cream/55 font-sans">
+        Live homepage capture ·{' '}
+        <a
+          href={study.liveUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-gold underline underline-offset-4 decoration-gold/40 hover:text-cream transition-colors focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
+        >
+          {study.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+        </a>
+      </p>
+
+      <div className="max-w-[220px] md:max-w-[180px] border border-gold/20 bg-charcoal-950/50 p-2">
+        <CaseStudyScreenshot shots={study.screenshots} variant="mobile" loading="lazy" />
+        <p className="mt-2 text-[10px] text-cream/50 font-sans text-center uppercase tracking-wider">
+          Mobile ATF
+        </p>
+      </div>
+    </div>
 
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
       <div className="lg:col-span-7 space-y-6">

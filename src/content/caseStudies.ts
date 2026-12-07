@@ -1,3 +1,17 @@
+/** Public homepage ATF capture — dimensions match optimized files under /public/case-studies. */
+export interface CaseStudyShot {
+  webp: string;
+  avif: string;
+  width: number;
+  height: number;
+  alt: string;
+}
+
+export interface CaseStudyScreenshotSet {
+  desktop: CaseStudyShot;
+  mobile: CaseStudyShot;
+}
+
 export interface CaseStudyItem {
   id: string;
   featured?: boolean;
@@ -11,6 +25,10 @@ export interface CaseStudyItem {
   deliverables: string[];
   liveUrl: string;
   ctaLabel: string;
+  /** Real live-site ATF screenshots (desktop + mobile). Omit until captured. */
+  screenshots: CaseStudyScreenshotSet;
+  /** One factual line for homepage/LJ proof teasers — no invented metrics. */
+  homeTeaser: string;
   capabilitiesTitle: string;
   capabilitiesHeading: string;
   capabilitiesDescription: string;
@@ -18,17 +36,45 @@ export interface CaseStudyItem {
   quote: string;
 }
 
+const DESKTOP = { width: 1200, height: 750 } as const;
+const MOBILE = { width: 750, height: 1624 } as const;
+
+function shots(
+  slug: string,
+  client: string,
+  liveHost: string,
+): CaseStudyScreenshotSet {
+  const base = `/case-studies/${slug}`;
+  return {
+    desktop: {
+      webp: `${base}-desktop.webp`,
+      avif: `${base}-desktop.avif`,
+      width: DESKTOP.width,
+      height: DESKTOP.height,
+      alt: `Above-the-fold screenshot of the live ${client} homepage at ${liveHost}`,
+    },
+    mobile: {
+      webp: `${base}-mobile.webp`,
+      avif: `${base}-mobile.avif`,
+      width: MOBILE.width,
+      height: MOBILE.height,
+      alt: `Mobile above-the-fold screenshot of the live ${client} homepage at ${liveHost}`,
+    },
+  };
+}
+
 export const caseStudiesContent = {
   sectionId: "case-study",
   /**
-   * Visual proof backlog (screenshots / permitted metrics): see
-   * docs/michael-case-study-proof-todo.md — do not invent outcomes.
+   * Visual proof: real ATF screenshots under public/case-studies/.
+   * Do not invent metrics, reviews, or AggregateRating schema — see
+   * docs/michael-case-study-proof-todo.md.
    */
-  /** Homepage flagship teaser */
+  /** Homepage portfolio proof */
   homeBadge: "Proven Launch Model",
-  homeHeading: "Flagship Client Launch",
+  homeHeading: "Client Sites We Built",
   homeSubhead:
-    "One flagship launch—Texas setup through client-owned Google Cloud. Full portfolio on the Case Studies page.",
+    "Live public sites transferred to the owners on Google Cloud—fabrication, local retail, and home services. Screenshots are real above-the-fold captures.",
   viewAllLabel: "View All Case Studies",
   viewAllHref: "/case-studies",
   homeConsultLabel: "Schedule a Consultation",
@@ -80,7 +126,14 @@ export const caseStudiesContent = {
         "Public Sector Procurement Alignment",
       ],
       liveUrl: "https://ironprairiefabrication.com/",
-      ctaLabel: "Visit Live Website",
+      ctaLabel: "Visit live site",
+      screenshots: shots(
+        "iron-prairie",
+        "Iron Prairie Fabrication Group LLC",
+        "ironprairiefabrication.com",
+      ),
+      homeTeaser:
+        "Client-owned fabrication site with parts catalog and Stripe/ACH checkout—$0 monthly agency retainer.",
       capabilitiesTitle: "Capabilities Focus",
       capabilitiesHeading: "Ranch, Industry & Agency Steelwork",
       capabilitiesDescription:
@@ -125,7 +178,14 @@ export const caseStudiesContent = {
         "BarberShop Schema + Local NAP",
       ],
       liveUrl: "https://www.thebarbershopbymike.com/",
-      ctaLabel: "Visit Live Website",
+      ctaLabel: "Visit live site",
+      screenshots: shots(
+        "barbershop",
+        "The Barbershop by Mike",
+        "thebarbershopbymike.com",
+      ),
+      homeTeaser:
+        "Replaced a $400+/mo vendor package with a client-owned site—booking, product catalog, and owner training included.",
       capabilitiesTitle: "Independence Focus",
       capabilitiesHeading: "Liberty to Maintain & Improve",
       capabilitiesDescription:
@@ -171,7 +231,14 @@ export const caseStudiesContent = {
         "Warning-Signs Diagnostic Guide",
       ],
       liveUrl: "https://www.maxpressfoundationrepair.com/",
-      ctaLabel: "Visit Live Website",
+      ctaLabel: "Visit live site",
+      screenshots: shots(
+        "max-press",
+        "Max Press Foundation Repair LLC",
+        "maxpressfoundationrepair.com",
+      ),
+      homeTeaser:
+        "Replaced a $500+/mo confined package with a client-owned foundation-repair authority site—inspection CTAs and city routes included.",
       capabilitiesTitle: "Authority Focus",
       capabilitiesHeading: "Residential Foundation Repair",
       capabilitiesDescription:
