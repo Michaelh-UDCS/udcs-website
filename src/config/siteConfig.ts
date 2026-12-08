@@ -167,18 +167,6 @@ export const siteConfig: SiteConfig = {
   updatedAt: "2026-12-07",
 };
 
-/** Human-readable "Updated …" for crawlable footer copy (UTC calendar date). */
-export function formatUpdatedDisplay(isoDate: string = siteConfig.updatedAt): string {
-  const [y, m, d] = isoDate.split("-").map(Number);
-  const date = new Date(Date.UTC(y, m - 1, d));
-  return date.toLocaleDateString("en-US", {
-    year: "numeric",
-    month: "long",
-    day: "numeric",
-    timeZone: "UTC",
-  });
-}
-
 /** tel: href from E.164 */
 export const phoneHref = `tel:${siteConfig.phoneE164}`;
 

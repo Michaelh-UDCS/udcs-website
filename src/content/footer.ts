@@ -1,7 +1,6 @@
 import {
   addressDisplay,
   emailHref,
-  formatUpdatedDisplay,
   phoneHref,
   siteConfig,
 } from "../config/siteConfig";
@@ -28,9 +27,6 @@ export interface FooterContent {
   serviceAreaNote: string;
   copyrightText: string;
   copyrightYear: number;
-  /** Crawlable freshness line — mirrors siteConfig.updatedAt / JSON-LD dateModified. */
-  updatedLabel: string;
-  updatedAtIso: string;
   socialLinks: {
     linkedin: string;
     twitter: string;
@@ -51,8 +47,6 @@ export const footerContent: FooterContent = {
   serviceAreaNote: "Serving Brazoria County & Greater Houston",
   copyrightText: "Universal Dynamic Consulting Services LLC",
   copyrightYear: siteConfig.copyrightYear,
-  updatedLabel: `Updated ${formatUpdatedDisplay(siteConfig.updatedAt)}`,
-  updatedAtIso: siteConfig.updatedAt,
   socialLinks: {
     linkedin: siteConfig.social.linkedin,
     twitter: siteConfig.social.twitter,
