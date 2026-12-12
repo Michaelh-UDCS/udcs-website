@@ -1,14 +1,15 @@
 # Universal Dynamic Consulting Services LLC
 
-> Self-hosted Google Cloud websites with $0 monthly agency fees, plus turnkey Texas business setup (Texas SOS filings, IRS EIN, SAM.gov registration) for companies in Lake Jackson, TX 77566, Brazoria County, and Greater Houston.
+> Industrial and B2B operations systems for Lake Jackson, TX and Greater Houston—plan jobs start to finish, unify POs, vendors, tickets, and status. Secondary track: self-hosted Google Cloud websites with $0 monthly agency fees, plus Texas SOS / EIN / SAM.gov setup.
 
 ## Services & Solutions
 
-- [Home](https://universal-dynamic.com/): Industrial and B2B ops systems—plan jobs start to finish; unify POs, vendors, tickets, and status. Optional lighter website track.
+- [Home](https://universal-dynamic.com/): Industrial and B2B ops systems—plan projects start to finish; owned systems with training so your team can change and deploy.
 - [Websites & Texas Setup](https://universal-dynamic.com/websites): Self-hosted Google Cloud websites, $0 monthly agency fees, and Texas SOS / EIN / SAM.gov setup.
+- [Case Studies](https://universal-dynamic.com/case-studies): Iron Prairie, The Barbershop by Mike, and Max Press—client-owned launches in Texas.
 - [Lake Jackson, TX Services](https://universal-dynamic.com/services/lake-jackson-tx): Local business setup, SAM.gov registration, and custom web design for the 77566 area.
 - [About](https://universal-dynamic.com/about): Founder credentials, mission, and ownership-first consulting model.
-- [Contact](https://universal-dynamic.com/contact): Free consultation for business setup, SAM.gov, or a self-hosted website.
+- [Contact](https://universal-dynamic.com/contact): Free consultation for ops systems, websites, or Texas business setup.
 
 ## Key Entity Details
 

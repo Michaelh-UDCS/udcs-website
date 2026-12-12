@@ -1,6 +1,6 @@
 # Universal Dynamic Consulting Services LLC — Full Agent Corpus
 
-> Universal Dynamic Consulting Services LLC builds self-hosted Google Cloud websites with $0 monthly agency fees and delivers turnkey Texas business setup (Texas SOS filings, IRS EIN, SAM.gov registration) for companies in Lake Jackson, TX 77566, Brazoria County, and Greater Houston.
+> Universal Dynamic Consulting Services LLC builds industrial and B2B operations systems (plan jobs start to finish; unify POs, vendors, tickets, and status) for companies in Lake Jackson, TX 77566, Brazoria County, and Greater Houston—plus a lighter track for self-hosted Google Cloud websites with $0 monthly agency fees and Texas SOS / EIN / SAM.gov setup.
 
 Domain: https://universal-dynamic.com
 Last updated: 2026-12-12
@@ -23,12 +23,13 @@ Last updated: 2026-12-12
 
 ## 2. Value Proposition
 
-Universal Dynamic exists to close the gap between where a small business starts and where it needs to be — legally registered, federally compliant, and online with a fast, modern presence that belongs entirely to the owner.
+Universal Dynamic exists to close the gap between chaotic industrial/B2B operations and planned, owned systems—and, when needed, between renting a website and owning one on Google Cloud.
 
 Core offers:
-1. Self-hosted Google Cloud / Firebase websites with Day-1 admin key transfer and ~$0/month base hosting for standard traffic.
-2. Zero monthly agency fees after delivery (clients pay Google for hosting, not an agency retainer).
-3. Turnkey Texas business setup: Texas Secretary of State entity filings, IRS EIN, SAM.gov / UEI / CAGE readiness.
+1. Industrial & B2B ops systems: plan projects start to finish; Purchase Order, Vendor & Client Data, Document Control, Project Tracking, Security—owned by the client with training to change and deploy.
+2. Self-hosted Google Cloud / Firebase websites with Day-1 admin key transfer and ~$0/month base hosting for standard traffic (see `/websites`).
+3. Zero monthly agency fees after delivery (clients pay Google for hosting, not an agency retainer).
+4. Turnkey Texas business setup: Texas Secretary of State entity filings, IRS EIN, SAM.gov / UEI / CAGE readiness.
 
 ---
 
