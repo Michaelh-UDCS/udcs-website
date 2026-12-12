@@ -3,11 +3,11 @@
 **Date:** 2026-12-12  
 **Workspace root:** `C:\dev\websites\UDCS Website`  
 **Account:** `michael@universal-dynamic.com`  
-**Live:** `/demo` industrial ops launch · commit **`caf3e9b`** on `demo/industrial-reimagine` · Firebase `universal-dynamic-website` · IndexNow **200** · https://universal-dynamic.com/demo
+**Live:** Industrial ops at `/` · website funnel at `/websites` · branch `demo/industrial-reimagine` · Firebase `universal-dynamic-website` · IndexNow **200** · https://universal-dynamic.com
 
-## Active — Industrial `/demo` launch — 2026-12-12
+## Active — Industrial home vs websites split — 2026-12-12
 
-**Verdict: SHIPPED** (home + `/demo` live LH mobile **100×4** after warm; GSC inspect PENDING HUMAN)
+**Verdict: SHIPPED** — `/` industrial-only + thin bridge to `/websites`; FAQ/Comparison stay on `/websites`
 
 ### Shipped
 | Item | Detail |
