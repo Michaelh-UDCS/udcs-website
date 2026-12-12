@@ -31,15 +31,15 @@ const Layout = () => (
 
 export const routes: RouteRecord[] = [
   {
-    path: 'ops-systems',
+    // Public homepage = industrial / B2B ops (universal-dynamic.com/)
+    path: '/',
     element: <DemoPage />,
   },
   {
-    path: '/',
     element: <Layout />,
     children: [
       {
-        index: true,
+        path: 'websites',
         element: <HomePage />,
       },
       {
@@ -85,7 +85,7 @@ export const routes: RouteRecord[] = [
       {
         path: '*',
         element: <NotFoundPage />,
-      }
-    ]
-  }
+      },
+    ],
+  },
 ];

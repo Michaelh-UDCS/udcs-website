@@ -10,12 +10,27 @@ import { Comparison } from '../components/Comparison';
 import { SmallBusinessStrip } from '../demo/components/SmallBusinessStrip';
 import { DemoCaseStudies } from '../demo/components/DemoCaseStudies';
 import { ScopingForm } from '../demo/components/ScopingForm';
+import { Faq } from '../components/Faq';
 import { StickyMobileCta } from '../components/StickyMobileCta';
 import { Footer } from '../components/Footer';
+import { faqContent } from '../content/faq';
 import { siteConfig } from '../config/siteConfig';
 
 export const DemoPage: React.FC = () => {
-  const meta = routeMeta['/ops-systems'];
+  const meta = routeMeta['/'];
+
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqContent.faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
 
   const webPageSchema = meta
     ? {
@@ -58,13 +73,13 @@ export const DemoPage: React.FC = () => {
         </Head>
       )}
 
-      <a href="#demo-main" className="skip-to-content">
+      <a href="#main-content" className="skip-to-content">
         Skip to content
       </a>
 
       <DemoNav />
 
-      <main id="demo-main">
+      <main id="main-content">
         <DemoHero />
         <PathSplit />
         <WorkflowSuite />
@@ -72,15 +87,20 @@ export const DemoPage: React.FC = () => {
         <Comparison />
         <SmallBusinessStrip />
         <DemoCaseStudies />
+        <Faq />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+        {webPageSchema && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
+          />
+        )}
         <ScopingForm />
         <StickyMobileCta />
       </main>
-      {webPageSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }}
-        />
-      )}
 
       <Footer />
     </div>

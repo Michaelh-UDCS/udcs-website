@@ -88,10 +88,10 @@ export const demoContent = {
     links: [
       { name: 'Operations', href: '#industrial' },
       { name: 'Websites', href: '#small-business' },
-      { name: 'About Michael', href: '#founder' },
+      { name: 'About', href: '/about' },
       { name: 'Savings', href: '#comparison' },
       { name: 'Proof', href: '#case-study' },
-      { name: 'Talk to Us', href: '#contact' },
+      { name: 'Contact', href: '/contact' },
     ] as DemoNavLink[],
     ctaLabel: 'Book a Call',
     ctaHref: '#contact',

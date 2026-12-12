@@ -13,7 +13,7 @@ import { faqContent } from '../content/faq';
 import { siteConfig } from '../config/siteConfig';
 
 export const HomePage: React.FC = () => {
-    const meta = routeMeta['/'];
+    const meta = routeMeta['/websites'];
     const faqSchema = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -31,7 +31,7 @@ export const HomePage: React.FC = () => {
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": meta?.title ?? siteConfig.brand,
-      "url": `${siteConfig.domain}/`,
+      "url": meta?.canonical ?? `${siteConfig.domain}/websites`,
       "description": meta?.description,
       "datePublished": siteConfig.publishedAt,
       "dateModified": siteConfig.updatedAt,

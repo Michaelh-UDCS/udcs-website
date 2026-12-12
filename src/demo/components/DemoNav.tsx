@@ -17,7 +17,7 @@ export const DemoNav: React.FC = () => {
       <div className="container mx-auto px-6 md:px-12 flex justify-between items-center gap-4">
         {/* Logo */}
         <a
-          href="#demo-top"
+          href="/"
           className="flex items-center gap-3 group shrink-0 focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
         >
           <div className="relative shrink-0">

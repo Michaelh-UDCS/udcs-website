@@ -88,12 +88,15 @@ export default defineConfig(({ mode, isSsrBuild }) => {
         cleanHtml = cleanHtml.replace(/<script[^>]*>window\.__VITE_REACT_SSG_HASH__[\s\S]*?<\/script>/gi, '');
 
         // 5. Inject island scripts
+        // Ops homepage (ud-demo) is the site root; keep legacy path names for island injection.
         const isDemoRoute =
+          route === '/' ||
+          route === '' ||
           route === '/ops-systems' ||
           route === 'ops-systems' ||
           route === '/demo' ||
           route === 'demo';
-        const isCalcRoute = route === '/' || route === '' || isDemoRoute;
+        const isCalcRoute = isDemoRoute || route === '/websites' || route === 'websites';
         const stickyScript = isCalcRoute ? `<script type="module" defer src="/${stickyCtaFile}"></script>` : '';
         const demoScript = isDemoRoute ? `<script type="module" defer src="/${demoFile}"></script>` : '';
         const islandScripts = `<script type="module" defer src="/${revealFile}"></script><script type="module" defer src="/${heroGlowFile}"></script><script type="module" defer src="/${navFile}"></script><script type="module" defer src="/${analyticsFile}"></script>${isCalcRoute ? `<script type="module" defer src="/${calcFile}"></script>` : ''}${stickyScript}${demoScript}</body>`;

@@ -61,7 +61,7 @@ export const footerContent: FooterContent = {
   },
   legalLinks: [
     { name: "About", href: "/about" },
-    { name: "Ops Systems", href: "/ops-systems" },
+    { name: "Websites", href: "/websites" },
     { name: "Case Studies", href: "/case-studies" },
     { name: "Contact", href: "/contact" },
     { name: "Lake Jackson, TX", href: "/services/lake-jackson-tx" },

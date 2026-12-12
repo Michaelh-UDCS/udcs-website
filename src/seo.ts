@@ -7,9 +7,17 @@ export interface RouteMeta {
 
 export const routeMeta: Record<string, RouteMeta> = {
   '/': {
-    title: 'Cloud Web Design & Texas Business Setup | Universal Dynamic',
-    description: 'High-speed Google Cloud websites with $0 monthly fees, Texas business setup and SAM.gov, plus local SEO for Lake Jackson, Angleton, and Freeport, TX.',
+    title: 'Industrial & B2B Ops—Plan Projects | Universal Dynamic',
+    description:
+      'For industrial & B2B operators tired of firefighting—plan jobs start to finish, unify POs, vendors, tickets, and status. Plain English. Lake Jackson, TX.',
     canonical: 'https://universal-dynamic.com/',
+    robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
+  },
+  '/websites': {
+    title: 'Cloud Web Design & Texas Business Setup | Universal Dynamic',
+    description:
+      'High-speed Google Cloud websites with $0 monthly fees, Texas business setup and SAM.gov, plus local SEO for Lake Jackson, Angleton, and Freeport, TX.',
+    canonical: 'https://universal-dynamic.com/websites',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   },
   '/about': {
@@ -72,12 +80,5 @@ export const routeMeta: Record<string, RouteMeta> = {
     canonical: 'https://universal-dynamic.com/404',
     robots: 'noindex, nofollow',
   },
-  '/ops-systems': {
-    title: 'Industrial & B2B Ops—Plan Projects | Universal Dynamic',
-    description:
-      'For industrial & B2B operators tired of firefighting—plan jobs start to finish, unify POs, vendors, tickets, and status. Plain English. Lake Jackson, TX.',
-    canonical: 'https://universal-dynamic.com/ops-systems',
-    robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
-  }
 };
 

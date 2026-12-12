@@ -11,12 +11,22 @@
     "redirects": [
       {
         "source": "/demo",
-        "destination": "/ops-systems",
+        "destination": "/",
         "type": 301
       },
       {
         "source": "/demo/**",
-        "destination": "/ops-systems",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/ops-systems",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/ops-systems/**",
+        "destination": "/",
         "type": 301
       }
     ],
