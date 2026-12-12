@@ -3,34 +3,17 @@ import { Head } from 'vite-react-ssg';
 import { routeMeta } from '../seo';
 import { DemoNav } from '../demo/components/DemoNav';
 import { DemoHero } from '../demo/components/DemoHero';
-import { PathSplit } from '../demo/components/PathSplit';
 import { WorkflowSuite } from '../demo/components/WorkflowSuite';
 import { Ownership } from '../demo/components/Ownership';
-import { Comparison } from '../components/Comparison';
-import { SmallBusinessStrip } from '../demo/components/SmallBusinessStrip';
+import { WebsitesBridge } from '../demo/components/WebsitesBridge';
 import { DemoCaseStudies } from '../demo/components/DemoCaseStudies';
 import { ScopingForm } from '../demo/components/ScopingForm';
-import { Faq } from '../components/Faq';
 import { StickyMobileCta } from '../components/StickyMobileCta';
 import { Footer } from '../components/Footer';
-import { faqContent } from '../content/faq';
 import { siteConfig } from '../config/siteConfig';
 
 export const DemoPage: React.FC = () => {
   const meta = routeMeta['/'];
-
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqContent.faqs.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
 
   const webPageSchema = meta
     ? {
@@ -81,17 +64,10 @@ export const DemoPage: React.FC = () => {
 
       <main id="main-content">
         <DemoHero />
-        <PathSplit />
         <WorkflowSuite />
         <Ownership />
-        <Comparison />
-        <SmallBusinessStrip />
+        <WebsitesBridge />
         <DemoCaseStudies />
-        <Faq />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
         {webPageSchema && (
           <script
             type="application/ld+json"

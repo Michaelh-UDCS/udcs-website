@@ -18,7 +18,7 @@ export const navigationContent: NavigationContent = {
   brandTagline: "CONSULTING SERVICES LLC",
   navLinks: [
     { name: "About", href: "/about" },
-    { name: "Ownership", href: "/#comparison" },
+    { name: "Ownership", href: "/websites#comparison" },
     { name: "Websites", href: "/websites" },
     { name: "Case Studies", href: "/case-studies" },
     { name: "Contact", href: "/contact" },

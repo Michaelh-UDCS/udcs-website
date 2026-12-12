@@ -82,12 +82,6 @@ export const DemoHero: React.FC = () => {
                 />
               </a>
 
-              <a
-                href={hero.secondaryCta.href}
-                className="px-8 py-4 min-h-11 border border-gold/30 bg-navy/30 text-cream font-bold tracking-[0.18em] uppercase text-xs hover:border-gold hover:text-gold transition-colors inline-flex items-center justify-center focus-visible:outline focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-gold"
-              >
-                {hero.secondaryCta.label}
-              </a>
             </div>
 
             <div className="flex flex-wrap justify-center lg:justify-start gap-2.5 text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-gold">

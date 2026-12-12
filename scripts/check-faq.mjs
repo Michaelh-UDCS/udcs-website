@@ -1,7 +1,7 @@
 ﻿import fs from 'fs';
 
 const htmlFiles = [
-  'dist/index.html',
+  'dist/websites.html',
   'dist/guides/google-workspace-for-startups.html',
 ];
 

@@ -87,9 +87,8 @@ export const demoContent = {
   nav: {
     links: [
       { name: 'Operations', href: '#industrial' },
-      { name: 'Websites', href: '#small-business' },
+      { name: 'Websites', href: '/websites' },
       { name: 'About', href: '/about' },
-      { name: 'Savings', href: '#comparison' },
       { name: 'Proof', href: '#case-study' },
       { name: 'Contact', href: '/contact' },
     ] as DemoNavLink[],
@@ -109,10 +108,6 @@ export const demoContent = {
       label: 'See How It Helps',
       href: '#industrial',
     },
-    secondaryCta: {
-      label: 'Website (lighter track)',
-      href: '#small-business',
-    },
     proofChips: [
       'Industrial & B2B operators',
       'Plain English, not tech talk',
@@ -125,8 +120,7 @@ export const demoContent = {
       vesselSpecs: 'Scope → buy → track → ship—mapped before the scramble',
       telemetry: [
         { label: 'Reacting to fires', value: 'Way down', highlight: false },
-        { label: 'Who owns it?', value: 'You do', highlight: false },
-        { label: 'Monthly agency fee', value: '$0', highlight: true },
+        { label: 'Who owns it?', value: 'You do', highlight: true },
       ],
     },
   },
