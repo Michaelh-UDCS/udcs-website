@@ -31,7 +31,7 @@ const Layout = () => (
 
 export const routes: RouteRecord[] = [
   {
-    path: 'demo',
+    path: 'ops-systems',
     element: <DemoPage />,
   },
   {

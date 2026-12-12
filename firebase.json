@@ -8,6 +8,18 @@
       "**/.*",
       "**/node_modules/**"
     ],
+    "redirects": [
+      {
+        "source": "/demo",
+        "destination": "/ops-systems",
+        "type": 301
+      },
+      {
+        "source": "/demo/**",
+        "destination": "/ops-systems",
+        "type": 301
+      }
+    ],
     "headers": [
       {
         "source": "**",

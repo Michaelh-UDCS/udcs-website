@@ -75,7 +75,7 @@ async function runAudits() {
     '/',
     '/about',
     '/case-studies',
-    '/demo',
+    '/ops-systems',
     '/contact',
     '/services/lake-jackson-tx',
     '/guides/google-workspace-for-startups',

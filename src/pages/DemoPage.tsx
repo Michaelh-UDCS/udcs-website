@@ -15,7 +15,7 @@ import { Footer } from '../components/Footer';
 import { siteConfig } from '../config/siteConfig';
 
 export const DemoPage: React.FC = () => {
-  const meta = routeMeta['/demo'];
+  const meta = routeMeta['/ops-systems'];
 
   const webPageSchema = meta
     ? {

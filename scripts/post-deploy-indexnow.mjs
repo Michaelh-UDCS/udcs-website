@@ -12,7 +12,7 @@ const urls = [
   `https://${DOMAIN}/`,
   `https://${DOMAIN}/about`,
   `https://${DOMAIN}/case-studies`,
-  `https://${DOMAIN}/demo`,
+  `https://${DOMAIN}/ops-systems`,
   `https://${DOMAIN}/contact`,
   `https://${DOMAIN}/services/lake-jackson-tx`,
   `https://${DOMAIN}/guides/google-workspace-for-startups`,

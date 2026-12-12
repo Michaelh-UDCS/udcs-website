@@ -2,7 +2,7 @@ import fs from 'fs';
 
 const routes = [
   { loc: 'https://universal-dynamic.com/', priority: '1.0', changefreq: 'weekly' },
-  { loc: 'https://universal-dynamic.com/demo', priority: '0.9', changefreq: 'weekly' },
+  { loc: 'https://universal-dynamic.com/ops-systems', priority: '0.9', changefreq: 'weekly' },
   { loc: 'https://universal-dynamic.com/about', priority: '0.8', changefreq: 'monthly' },
   { loc: 'https://universal-dynamic.com/case-studies', priority: '0.9', changefreq: 'monthly' },
   { loc: 'https://universal-dynamic.com/contact', priority: '0.8', changefreq: 'monthly' },

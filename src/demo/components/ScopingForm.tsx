@@ -39,7 +39,7 @@ export const ScopingForm: React.FC = () => {
             <input
               type="hidden"
               name="_subject"
-              value="New Universal Dynamic Build Inquiry (Demo)"
+              value="New Universal Dynamic Ops Systems Inquiry"
             />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_captcha" value="false" />

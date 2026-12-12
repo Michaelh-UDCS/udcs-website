@@ -88,7 +88,11 @@ export default defineConfig(({ mode, isSsrBuild }) => {
         cleanHtml = cleanHtml.replace(/<script[^>]*>window\.__VITE_REACT_SSG_HASH__[\s\S]*?<\/script>/gi, '');
 
         // 5. Inject island scripts
-        const isDemoRoute = route === '/demo' || route === 'demo';
+        const isDemoRoute =
+          route === '/ops-systems' ||
+          route === 'ops-systems' ||
+          route === '/demo' ||
+          route === 'demo';
         const isCalcRoute = route === '/' || route === '' || isDemoRoute;
         const stickyScript = isCalcRoute ? `<script type="module" defer src="/${stickyCtaFile}"></script>` : '';
         const demoScript = isDemoRoute ? `<script type="module" defer src="/${demoFile}"></script>` : '';

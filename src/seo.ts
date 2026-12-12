@@ -72,11 +72,11 @@ export const routeMeta: Record<string, RouteMeta> = {
     canonical: 'https://universal-dynamic.com/404',
     robots: 'noindex, nofollow',
   },
-  '/demo': {
+  '/ops-systems': {
     title: 'Industrial & B2B Ops—Plan Projects | Universal Dynamic',
     description:
       'For industrial & B2B operators tired of firefighting—plan jobs start to finish, unify POs, vendors, tickets, and status. Plain English. Lake Jackson, TX.',
-    canonical: 'https://universal-dynamic.com/demo',
+    canonical: 'https://universal-dynamic.com/ops-systems',
     robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   }
 };
