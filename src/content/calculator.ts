@@ -65,8 +65,8 @@ export const calculatorContent: CalculatorContent = {
   },
   breakdownLabel: "Show breakdown",
   summary: {
-    text: "With Universal Dynamic, your website base hosting on Google Cloud is ~$0/month for standard traffic. Zero agency markups.",
-    ctaText: "Eliminate My Fees",
+    text: "You pay for the build and training—not an endless monthly agency or hosting markup. Base Google Cloud hosting for standard traffic is typically near $0/month in your own account.",
+    ctaText: "Eliminate Endless Subscriptions and Fees",
     ctaHref: "#contact",
   },
   disclaimer:

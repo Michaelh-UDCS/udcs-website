@@ -43,6 +43,7 @@ server.listen(5189, async () => {
     '/',
     '/about',
     '/case-studies',
+    '/demo',
     '/contact',
     '/services/lake-jackson-tx',
     '/guides/google-workspace-for-startups',

@@ -13,6 +13,7 @@ import { LakeJacksonPage } from './pages/LakeJacksonPage';
 import { GoogleWorkspaceStartupsPage } from './pages/GoogleWorkspaceStartupsPage';
 import { ThankYouPage } from './pages/ThankYouPage';
 import { NotFoundPage } from './pages/NotFoundPage';
+import { DemoPage } from './pages/DemoPage';
 import { Footer } from './components/Footer';
 import { ScrollToTop } from './components/ScrollToTop';
 
@@ -29,6 +30,10 @@ const Layout = () => (
 );
 
 export const routes: RouteRecord[] = [
+  {
+    path: 'demo',
+    element: <DemoPage />,
+  },
   {
     path: '/',
     element: <Layout />,

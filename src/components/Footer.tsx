@@ -15,8 +15,6 @@ export const Footer: React.FC = () => {
     serviceAreaNote,
     copyrightText,
     copyrightYear,
-    updatedLabel,
-    updatedAtIso,
     socialLinks,
     legalLinks,
   } = footerContent;
@@ -41,11 +39,14 @@ export const Footer: React.FC = () => {
               <p className="text-[11px] text-cream/70 pt-1">{serviceAreaNote}</p>
             </address>
 
-            <p className="text-cream/60 text-[11px] mt-5 font-sans tracking-wide">
-              <time dateTime={updatedAtIso}>{updatedLabel}</time>
-            </p>
-            <p className="text-cream/70 text-[10px] mt-3 font-sans uppercase tracking-[0.2em]">
-              © {copyrightYear} {copyrightText}
+            <p className="text-cream/55 text-[8px] sm:text-[9px] mt-5 font-sans uppercase tracking-[0.18em]">
+              © {copyrightYear}{' '}
+              <Link
+                to="/"
+                className="hover:text-gold transition-colors focus-visible:ring-1 focus-visible:ring-gold focus-visible:outline-none"
+              >
+                {copyrightText}
+              </Link>
             </p>
           </div>
 

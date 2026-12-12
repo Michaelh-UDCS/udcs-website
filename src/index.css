@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./demo/demo.css";
 @config "../tailwind.config.js";
 /* @font-face lives in /fonts.css — deferred after load so WOFF2 never contends with LCP */
 
