@@ -30,11 +30,11 @@
 | Live LH `/` mobile | **100** | **100** | **100** | **100** | |
 | Live LH `/demo` mobile | **100** | **100** | **100** | **100** | Warm + `fetchPriority=high`; LCP **1.1s** |
 | Field CrUX | PENDING FIELD | — | — | — | |
-| GSC URL Inspection `/demo` | **PENDING HUMAN** (Google sign-in) | | | | |
+| GSC URL Inspection `/demo` | **Requested indexing** 2026-12-12 · was “URL unknown to Google” | | | | |
 
 **BLOCKERS:** none  
 **WARNINGS:** cold CDN can still flake `/demo` Perf before warm; hero JPG ~450KB — compress next pass  
-**Next:** GSC inspect + request indexing for `/demo` as `michael@`; merge branch to `master` when ready
+**Next:** Re-check GSC URL Inspection in a few days; merge branch to `master` when ready
 
 ---
 
