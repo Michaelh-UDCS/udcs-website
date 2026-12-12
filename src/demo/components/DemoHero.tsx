@@ -17,6 +17,7 @@ export const DemoHero: React.FC = () => {
           alt=""
           width={1344}
           height={756}
+          fetchPriority="high"
           decoding="async"
           className="ud-ken-burns absolute inset-0 h-full w-full object-cover opacity-35"
         />

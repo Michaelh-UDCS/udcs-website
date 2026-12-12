@@ -1,6 +1,6 @@
 # UDCS Website — Workspace Memory
 
-Last verified: **2026-10-24**
+Last verified: **2026-12-12**
 
 > Persistent local memory for agents. Read this before guessing about accounts, hosting, or contact-form delivery.
 
@@ -10,11 +10,12 @@ Last verified: **2026-10-24**
 
 | Field | Value |
 | :--- | :--- |
-| Local path | `C:\Users\micha\Desktop\UDCS Website` |
-| Active branch | `master` (tracks `origin/master`) |
+| Local path | `C:\dev\websites\UDCS Website` |
+| Active branch | `demo/industrial-reimagine` (tracks `origin/demo/industrial-reimagine`) — `/demo` launch live; merge to `master` pending |
 | Architecture | Zero-hydration SSG (`vite-react-ssg` + Tailwind v4 + vanilla JS islands) |
 | Domain | `https://universal-dynamic.com` |
 | Quality target | 100/100/100/100 mobile Lighthouse |
+| Latest ship | **2026-12-12** — indexable `/demo` industrial ops page · commit `caf3e9b` · Firebase `universal-dynamic-website` · IndexNow 200 |
 
 ---
 

@@ -1,11 +1,44 @@
 # MISSION CONTROL — Ultra-Premium Gate 100
 
-**Date:** 2026-09-23  
-**Workspace root:** `C:\Users\micha\Desktop\UDCS Website`  
+**Date:** 2026-12-12  
+**Workspace root:** `C:\dev\websites\UDCS Website`  
 **Account:** `michael@universal-dynamic.com`  
-**Live:** Audit remediation **2026-09-23** · commits **`0c533ee`** + **`a444104`** pushed `origin/master` · Firebase `universal-dynamic-website` · LM **2026-09-23 11:30:51 GMT** · IndexNow **200** · https://universal-dynamic.com
+**Live:** `/demo` industrial ops launch · commit **`caf3e9b`** on `demo/industrial-reimagine` · Firebase `universal-dynamic-website` · IndexNow **200** · https://universal-dynamic.com/demo
 
-## Active — Elite audit ship — 2026-09-23
+## Active — Industrial `/demo` launch — 2026-12-12
+
+**Verdict: SHIPPED** (home live LH mobile **100×4**; `/demo` A11y/BP/SEO **100**, Perf **97** WARN / cold flake)
+
+### Shipped
+| Item | Detail |
+| :--- | :--- |
+| Route | `/demo` indexable (`index, follow…`) · sitemap + IndexNow · nav/footer “Ops Systems” |
+| Content | Planned-ops B2B positioning · ERP screens · ownership/training · anonymized board/ticket previews |
+| Commit | `caf3e9b` · branch `demo/industrial-reimagine` · pushed `origin` |
+| Deploy | `npm run deploy` as `michael@universal-dynamic.com` → `universal-dynamic-website` |
+| IndexNow | 9 URLs · status **200** |
+
+### Live markers (post-deploy)
+- `/demo` robots `index, follow, max-image-preview:large…` · canonical `https://universal-dynamic.com/demo`
+- Sitemap includes `/demo` · `updatedAt` / lastmod **2026-12-12**
+- Identity: `michael@universal-dynamic.com` · project `universal-dynamic-website`
+
+### Gate 100 card (2026-12-12)
+| Surface | Perf | A11y | BP | SEO | Notes |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| Lab LH mobile indexables | **100** | **100** | **100** | **100** | `/demo` lab Perf **99** |
+| Live LH `/` mobile | **100** | **100** | **100** | **100** | |
+| Live LH `/demo` mobile | **97** | **100** | **100** | **100** | Perf WARN; cold LCP flake |
+| Field CrUX | PENDING FIELD | — | — | — | |
+| GSC URL Inspection `/demo` | **PENDING HUMAN** (Google sign-in) | | | | |
+
+**BLOCKERS:** none for A11y/BP/SEO  
+**WARNINGS:** `/demo` live Perf 95–99; hero JPG ~450KB — compress next pass  
+**Next:** GSC inspect + request indexing for `/demo` as `michael@`; merge branch to `master` when ready
+
+---
+
+## Prior — Elite audit ship — 2026-09-23
 
 **Verdict: PASS** (lab + live LH mobile **100×4**; live a11y/BP/SEO/agentic **100**; HTML `Cache-Control: no-cache` confirmed)
 
