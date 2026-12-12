@@ -5,6 +5,7 @@ import { Hero } from '../components/Hero';
 import { Comparison } from '../components/Comparison';
 import { HowItWorks } from '../components/HowItWorks';
 import { CaseStudy } from '../components/CaseStudy';
+import { WebsiteSupportingStudies } from '../components/WebsiteSupportingStudies';
 import { Contact } from '../components/Contact';
 import { Faq } from '../components/Faq';
 import { StickyMobileCta } from '../components/StickyMobileCta';
@@ -69,6 +70,7 @@ export const HomePage: React.FC = () => {
             <Comparison />
             <HowItWorks />
             <CaseStudy />
+            <WebsiteSupportingStudies />
             <Faq />
             <script
               type="application/ld+json"
