@@ -7,7 +7,7 @@
 
 ## Active — Industrial `/demo` launch — 2026-12-12
 
-**Verdict: SHIPPED** (home live LH mobile **100×4**; `/demo` A11y/BP/SEO **100**, Perf **97** WARN / cold flake)
+**Verdict: SHIPPED** (home + `/demo` live LH mobile **100×4** after warm; GSC inspect PENDING HUMAN)
 
 ### Shipped
 | Item | Detail |
@@ -28,12 +28,12 @@
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | Lab LH mobile indexables | **100** | **100** | **100** | **100** | `/demo` lab Perf **99** |
 | Live LH `/` mobile | **100** | **100** | **100** | **100** | |
-| Live LH `/demo` mobile | **97** | **100** | **100** | **100** | Perf WARN; cold LCP flake |
+| Live LH `/demo` mobile | **100** | **100** | **100** | **100** | Warm + `fetchPriority=high`; LCP **1.1s** |
 | Field CrUX | PENDING FIELD | — | — | — | |
 | GSC URL Inspection `/demo` | **PENDING HUMAN** (Google sign-in) | | | | |
 
-**BLOCKERS:** none for A11y/BP/SEO  
-**WARNINGS:** `/demo` live Perf 95–99; hero JPG ~450KB — compress next pass  
+**BLOCKERS:** none  
+**WARNINGS:** cold CDN can still flake `/demo` Perf before warm; hero JPG ~450KB — compress next pass  
 **Next:** GSC inspect + request indexing for `/demo` as `michael@`; merge branch to `master` when ready
 
 ---
