@@ -16,6 +16,26 @@
         "type": 301
       },
       {
+        "source": "/demo",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/demo/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/ops-systems",
+        "destination": "/",
+        "type": 301
+      },
+      {
+        "source": "/ops-systems/**",
+        "destination": "/",
+        "type": 301
+      },
+      {
         "source": "/lake-jackson",
         "destination": "/services/lake-jackson-tx",
         "type": 301
