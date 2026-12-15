@@ -42,9 +42,9 @@ export const modeASsgFirebaseContent: AuthorityGuideContent = {
       ],
     },
     {
-      heading: 'AI search bots vs training bots',
+      heading: 'AI crawlers and Google-Extended',
       body:
-        'robots.txt allows search/citation crawlers (Googlebot, Bingbot, OAI-SearchBot, Claude-SearchBot, Claude-User, PerplexityBot, Applebot, and peers) while training-oriented agents stay disallowed by default. Google does not use llms.txt for generative AI ranking; we keep optional llms.txt as an entity card for non-Google agents only.',
+        'robots.txt allows Google-Extended and general crawlers (User-agent: * Allow: /), with the sitemap at https://universal-dynamic.com/sitemap.xml. Google does not use llms.txt for generative AI ranking; we keep optional llms.txt as an entity card for non-Google agents only.',
       bullets: [
         'GSC Search generative AI control stays Include.',
         'Bing Copilot grounding shares the Bing index—IndexNow matters.',
