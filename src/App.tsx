@@ -15,6 +15,7 @@ import { GoogleWorkspaceStartupsPage } from './pages/GoogleWorkspaceStartupsPage
 import { LocalSeoTexasSabPage } from './pages/LocalSeoTexasSabPage';
 import { ModeASsgFirebasePage } from './pages/ModeASsgFirebasePage';
 import { ThankYouPage } from './pages/ThankYouPage';
+import { AppsPage } from './pages/AppsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 import { Footer } from './components/Footer';
 import { ScrollToTop } from './components/ScrollToTop';
@@ -87,6 +88,10 @@ export const routes: RouteRecord[] = [
       {
         path: 'thank-you',
         element: <ThankYouPage />,
+      },
+      {
+        path: 'apps',
+        element: <AppsPage />,
       },
       {
         path: '404',

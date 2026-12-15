@@ -49,6 +49,7 @@ server.listen(5189, async () => {
     '/privacy-policy',
     '/terms-of-service',
     '/thank-you',
+    '/apps',
     '/sitemap.xml',
     '/this-does-not-exist'
   ];

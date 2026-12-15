@@ -40,6 +40,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
           nav: path.resolve(__dirname, 'src/islands/nav.ts'),
           'sticky-cta': path.resolve(__dirname, 'src/islands/sticky-cta.ts'),
           analytics: path.resolve(__dirname, 'src/islands/analytics.ts'),
+          'apps-gate': path.resolve(__dirname, 'src/islands/apps-gate.ts'),
         },
         output: {
           entryFileNames: 'assets/[name]-[hash].js',
@@ -61,6 +62,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
         let navFile = 'assets/nav.js';
         let stickyCtaFile = 'assets/sticky-cta.js';
         let analyticsFile = 'assets/analytics.js';
+        let appsGateFile = 'assets/apps-gate.js';
         if (fs.existsSync(manifestPath)) {
           try {
             const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
@@ -70,6 +72,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
             if (manifest['src/islands/nav.ts']) navFile = manifest['src/islands/nav.ts'].file;
             if (manifest['src/islands/sticky-cta.ts']) stickyCtaFile = manifest['src/islands/sticky-cta.ts'].file;
             if (manifest['src/islands/analytics.ts']) analyticsFile = manifest['src/islands/analytics.ts'].file;
+            if (manifest['src/islands/apps-gate.ts']) appsGateFile = manifest['src/islands/apps-gate.ts'].file;
           } catch (e) {
             console.error('Error reading manifest in onPageRendered', e);
           }
@@ -86,6 +89,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
 
         // 5. Inject island scripts
         const isCalcRoute = route === '/' || route === '';
+        const isAppsRoute = route === '/apps' || route === 'apps';
         const needsStickyCta =
           isCalcRoute ||
           route.includes('lake-jackson-tx') ||
@@ -93,7 +97,10 @@ export default defineConfig(({ mode, isSsrBuild }) => {
         const stickyScript = needsStickyCta
           ? `<script type="module" defer src="/${stickyCtaFile}"></script>`
           : '';
-        const islandScripts = `<script type="module" defer src="/${revealFile}"></script><script type="module" defer src="/${heroGlowFile}"></script><script type="module" defer src="/${navFile}"></script><script type="module" defer src="/${analyticsFile}"></script>${isCalcRoute ? `<script type="module" defer src="/${calcFile}"></script>` : ''}${stickyScript}</body>`;
+        const appsGateScript = isAppsRoute
+          ? `<script type="module" defer src="/${appsGateFile}"></script>`
+          : '';
+        const islandScripts = `<script type="module" defer src="/${revealFile}"></script><script type="module" defer src="/${heroGlowFile}"></script><script type="module" defer src="/${navFile}"></script><script type="module" defer src="/${analyticsFile}"></script>${isCalcRoute ? `<script type="module" defer src="/${calcFile}"></script>` : ''}${stickyScript}${appsGateScript}</body>`;
         return cleanHtml.replace('</body>', islandScripts);
       },
       onFinished() {
@@ -109,6 +116,7 @@ export default defineConfig(({ mode, isSsrBuild }) => {
               file.startsWith('nav-') ||
               file.startsWith('sticky-cta-') ||
               file.startsWith('analytics-') ||
+              file.startsWith('apps-gate-') ||
               file.endsWith('.css') ||
               file.endsWith('.woff2') ||
               file.endsWith('.svg') ||

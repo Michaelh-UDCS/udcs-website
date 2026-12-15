@@ -91,6 +91,12 @@ export const routeMeta: Record<string, RouteMeta> = {
     canonical: 'https://universal-dynamic.com/thank-you',
     robots: 'noindex, nofollow',
   },
+  '/apps': {
+    title: 'ChemFab Apps | Universal Dynamic (internal)',
+    description: 'Internal ChemFab screen and app links for Tommy and ChemFab — not a public portfolio.',
+    canonical: 'https://universal-dynamic.com/apps',
+    robots: 'noindex, nofollow',
+  },
   '/404': {
     title: '404 - Page Not Found | Universal Dynamic Consulting Services LLC',
     description: 'The page you are looking for does not exist on this server.',
