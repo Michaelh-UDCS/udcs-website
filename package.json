@@ -23,7 +23,7 @@
     "@types/node": "^22.14.0",
     "@vitejs/plugin-react": "^5.0.0",
     "autoprefixer": "^10.4.24",
-    "firebase-tools": "^15.7.0",
+    "firebase-tools": "15.40.0",
     "lighthouse": "^13.4.1",
     "postcss": "^8.5.6",
     "react-helmet-async": "^3.0.0",
@@ -31,7 +31,9 @@
     "tailwindcss": "^4.2.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0",
-    "vite-react-ssg": "^0.9.3",
-    "vite-ssg": "^28.3.0"
+    "vite-react-ssg": "^0.9.3"
+  },
+  "overrides": {
+    "tar": "8.1.8"
   }
 }

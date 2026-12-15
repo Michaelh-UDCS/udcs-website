@@ -1,0 +1,8 @@
+# Require human review on deploy/auth and hosting security surfaces.
+# (Branch protection / rulesets must also require CODEOWNER reviews on master.)
+.github/ @Michaelh-UDCS
+firebase.json @Michaelh-UDCS
+firestore.rules @Michaelh-UDCS
+storage.rules @Michaelh-UDCS
+package.json @Michaelh-UDCS
+package-lock.json @Michaelh-UDCS

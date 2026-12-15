@@ -62,6 +62,7 @@ export const Contact: React.FC = () => {
                   id="name"
                   name="name"
                   required
+                  maxLength={120}
                   autoComplete="name"
                   placeholder="e.g. Sarah Jenkins"
                   className="ud-input"
@@ -77,6 +78,7 @@ export const Contact: React.FC = () => {
                   id="email"
                   name="email"
                   required
+                  maxLength={254}
                   autoComplete="email"
                   placeholder="e.g. sarah@example.com"
                   className="ud-input"
@@ -93,6 +95,7 @@ export const Contact: React.FC = () => {
                   type="tel"
                   id="phone"
                   name="phone"
+                  maxLength={40}
                   autoComplete="tel"
                   placeholder="e.g. (979) 417-6489"
                   className="ud-input"
@@ -136,6 +139,7 @@ export const Contact: React.FC = () => {
                 id="message"
                 name="message"
                 required
+                maxLength={5000}
                 rows={4}
                 placeholder="Share your business, website goals, or local SEO needs..."
                 className="ud-input ud-input--area"
@@ -156,6 +160,7 @@ export const Contact: React.FC = () => {
                     type="url"
                     id="currentUrl"
                     name="currentUrl"
+                    maxLength={2048}
                     autoComplete="url"
                     placeholder="https://… or leave blank"
                     className="ud-input"
