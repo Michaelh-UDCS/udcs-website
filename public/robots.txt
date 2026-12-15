@@ -1,14 +1,15 @@
-# ── SEARCH & AI CITATION (ALLOW) ─────────────────────────────
+# Allow all search, citation, and AI/training crawlers. No Disallow rules.
+
 User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 User-agent: Bingbot
 Allow: /
 
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
+User-agent: GPTBot
 Allow: /
 
 User-agent: OAI-SearchBot
@@ -17,7 +18,40 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
 Allow: /
 
 User-agent: DuckDuckBot
@@ -26,68 +60,25 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-User-agent: Applebot
-Allow: /
-
 User-agent: Bravebot
 Allow: /
 
-# Meta link previews (do not block)
 User-agent: facebookexternalhit
 Allow: /
 
-# ── GENERAL CRAWLERS ─────────────────────────────────────────
-User-agent: *
-Allow: /
-# noindex utility routes — keep out of discovery crawl budgets
-Disallow: /thank-you
-Disallow: /family-worship-assistant
-Disallow: /404
-
-# ── TRAINING / DATASET OPT-OUT (DEFAULT DISALLOW) ────────────
-# GPTBot = OpenAI foundation-model training (distinct from OAI-SearchBot).
-# Kept disallowed to match /privacy-policy ("cite, don't train").
-User-agent: GPTBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
 User-agent: meta-externalagent
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Amazonbot
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
+Allow: /
 
 User-agent: Diffbot
-Disallow: /
-
-User-agent: cohere-ai
-Disallow: /
+Allow: /
 
 User-agent: omgilibot
-Disallow: /
+Allow: /
 
 User-agent: Omgili
-Disallow: /
+Allow: /
 
-# ── NOTES ────────────────────────────────────────────────────
-# Brave Search: stealth index crawler follows Googlebot; Bravebot powers Leo AI.
-# ChatGPT-User & Perplexity-User are user-initiated (may ignore robots.txt).
-# Bytespider often ignores robots.txt — WAF/UA block is the real control if needed.
-# Re-audit quarterly — new AI crawlers appear regularly.
-# Last reviewed: 2026-12-07
+User-agent: *
+Allow: /
 
 Sitemap: https://universal-dynamic.com/sitemap.xml
