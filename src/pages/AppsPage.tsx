@@ -11,6 +11,7 @@ const statusClass: Record<string, string> = {
   pending: 'text-amber-300/90 border-amber-300/30 bg-amber-300/5',
   planned: 'text-cream/50 border-cream/15 bg-cream/5',
   blocked: 'text-rose-300/90 border-rose-300/30 bg-rose-300/5',
+  in_progress: 'text-sky-300/90 border-sky-300/30 bg-sky-300/5',
 };
 
 /**

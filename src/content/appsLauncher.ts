@@ -1,4 +1,4 @@
-export type AppLinkStatus = 'live' | 'pending' | 'planned' | 'blocked';
+export type AppLinkStatus = 'live' | 'pending' | 'planned' | 'blocked' | 'in_progress';
 
 export interface AppLinkCard {
   id: string;
@@ -10,6 +10,9 @@ export interface AppLinkCard {
   external: boolean;
 }
 
+/** Set when the Projx screens demo host is live (Cursor publish-app or other free host). */
+export const PROJX_SCREENS_DEMO_BASE: string | null = null;
+
 export const appsLauncherContent = {
   pageBadge: 'ChemFab · internal',
   pageHeading: 'Built screens & apps',
@@ -20,7 +23,7 @@ export const appsLauncherContent = {
   unlockLabel: 'Unlock',
   codeLabel: 'Access code',
   footerNote:
-    'Live Projx deploy and main branch are untouched. New Projx screens stay on feature branches until server access (SSH, .env, runner) is ready.',
+    'Live Projx deploy and main branch are untouched. New Projx screens stay on feature branches until server access (SSH, .env, runner) is ready. Demo hosts use fake seeded data only.',
   cards: [
     {
       id: 'fitter-guide',
@@ -52,12 +55,13 @@ export const appsLauncherContent = {
     {
       id: 'projx-screens',
       title: 'Projx new screens (28+)',
-      blurb:
-        'Purchasing, Quality/NCR, Turnarounds, MTRs, invoices, QB bridge, security, and more on mch/screens-local. Hosted demo not spun up yet.',
-      href: null,
-      status: 'pending',
-      statusNote: 'Needs demo host decision (or live Projx access)',
-      external: false,
+      blurb: PROJX_SCREENS_DEMO_BASE
+        ? 'Purchasing, Quality/NCR, Turnarounds, MTRs, invoices, QB bridge, security, and more. Seeded fake-data demo (not live ChemFab). Start at /dev-login.'
+        : 'Purchasing, Quality/NCR, Turnarounds, MTRs, invoices, QB bridge, security, and more on mch/screens-local. Hosted demo pending publish confirmation.',
+      href: PROJX_SCREENS_DEMO_BASE ? `${PROJX_SCREENS_DEMO_BASE}/dev-login` : null,
+      status: PROJX_SCREENS_DEMO_BASE ? 'live' : 'pending',
+      statusNote: PROJX_SCREENS_DEMO_BASE ? 'Seeded demo host' : 'Demo host pending Michael publish confirm',
+      external: true,
     },
     {
       id: 'projx-live-core',
@@ -70,11 +74,22 @@ export const appsLauncherContent = {
     },
     {
       id: 'document-control',
-      title: 'Document Control',
-      blurb: 'SharePoint folder exists; no build yet.',
+      title: 'Document Control (hub)',
+      blurb:
+        'Engineering Document Control under /dashboard/engineering/document-control. Five workers building phases now — not ready to demo.',
       href: null,
-      status: 'planned',
-      statusNote: 'Planned only',
+      status: 'in_progress',
+      statusNote: 'In progress · 5 workers',
+      external: false,
+    },
+    {
+      id: 'document-control-job',
+      title: 'Document Control (per-job)',
+      blurb:
+        'Per-job Document Control at /dashboard/engineering/document-control/[projectNo]. Same in-progress build as the hub.',
+      href: null,
+      status: 'in_progress',
+      statusNote: 'In progress · Phase 2+',
       external: false,
     },
   ] satisfies AppLinkCard[],
