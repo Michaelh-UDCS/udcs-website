@@ -1,0 +1,127 @@
+# Manual-only Firebase Hosting deploy.
+# Does NOT run on push to master — Michael approves visible changes before live.
+#
+# Auth (preferred → fallback):
+#   1. Workload Identity Federation via google-github-actions/auth
+#      Repo variables: WIF_PROVIDER, DEPLOY_SERVICE_ACCOUNT
+#      (see internal/security-audit/wif-setup.md when present)
+#   2. TEMPORARY: secrets.FIREBASE_TOKEN (firebase login:ci) — account-scoped;
+#      revoke after WIF is live. Never written to GITHUB_ENV.
+#
+# Supersedes the unpinned workflow from PR #21.
+name: Deploy hosting
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Deploy target
+        required: true
+        type: choice
+        options:
+          - preview
+          - production
+        default: preview
+      preview_channel:
+        description: Preview channel id (used when target=preview)
+        required: false
+        type: string
+        default: pr-preview
+
+# Minimal permissions: contents for checkout; id-token for WIF OIDC.
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: firebase-hosting-${{ github.event.inputs.target }}-${{ github.event.inputs.preview_channel || 'live' }}
+  cancel-in-progress: false
+
+env:
+  FIREBASE_PROJECT: universal-dynamic-website
+  # Pin CLI to the same version declared in package.json / lockfile (never @latest).
+  FIREBASE_TOOLS_VERSION: "15.40.0"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # Production uses a GitHub Environment so reviewers/wait timers can be required in repo settings.
+    environment: ${{ github.event.inputs.target == 'production' && 'production' || 'preview' }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Verify pinned firebase-tools
+        run: |
+          set -euo pipefail
+          INSTALLED="$(node -p "require('firebase-tools/package.json').version")"
+          if [ "$INSTALLED" != "$FIREBASE_TOOLS_VERSION" ]; then
+            echo "::error::firebase-tools mismatch: lockfile has ${INSTALLED}, expected ${FIREBASE_TOOLS_VERSION}"
+            exit 1
+          fi
+          echo "Using firebase-tools@${INSTALLED} from node_modules (not @latest)."
+
+      - name: Build
+        run: npm run build
+
+      # Preferred: keyless Google auth (Workload Identity Federation).
+      - name: Authenticate via Workload Identity Federation (preferred)
+        id: auth-wif
+        if: ${{ vars.WIF_PROVIDER != '' && vars.DEPLOY_SERVICE_ACCOUNT != '' }}
+        uses: google-github-actions/auth@c200f3691d83b41bf9bbd8638997a462592937ed # v2.1.13
+        with:
+          workload_identity_provider: ${{ vars.WIF_PROVIDER }}
+          service_account: ${{ vars.DEPLOY_SERVICE_ACCOUNT }}
+
+      # TEMPORARY FALLBACK — account-scoped login:ci token. Prefer WIF above.
+      # Secret is step-scoped via env only; never export to GITHUB_ENV or files.
+      - name: Resolve temporary FIREBASE_TOKEN fallback
+        id: auth-fallback
+        if: ${{ steps.auth-wif.outcome != 'success' }}
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${FIREBASE_TOKEN:-}" ]; then
+            echo "::error::Neither WIF (vars WIF_PROVIDER + DEPLOY_SERVICE_ACCOUNT) nor temporary FIREBASE_TOKEN is configured."
+            echo "::error::Complete WIF setup (see security-audit wif-setup notes), or set FIREBASE_TOKEN only as a short-lived bridge."
+            exit 1
+          fi
+          echo "::warning::TEMPORARY: using FIREBASE_TOKEN (firebase login:ci). This authenticates as a full Google user — revoke after WIF is live."
+          echo "use_token=true" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy preview channel
+        if: github.event.inputs.target == 'preview'
+        env:
+          # Only set when WIF did not run; empty when ADC from google-github-actions/auth is active.
+          FIREBASE_TOKEN: ${{ steps.auth-fallback.outputs.use_token == 'true' && secrets.FIREBASE_TOKEN || '' }}
+        run: |
+          set -euo pipefail
+          CHANNEL="${{ github.event.inputs.preview_channel }}"
+          if [ -z "$CHANNEL" ]; then
+            echo "::error::preview_channel is required when target=preview"
+            exit 1
+          fi
+          ./node_modules/.bin/firebase hosting:channel:deploy "$CHANNEL" \
+            --project "${FIREBASE_PROJECT}" \
+            --expires 7d \
+            --non-interactive
+
+      - name: Deploy production (live)
+        if: github.event.inputs.target == 'production'
+        env:
+          FIREBASE_TOKEN: ${{ steps.auth-fallback.outputs.use_token == 'true' && secrets.FIREBASE_TOKEN || '' }}
+        run: |
+          set -euo pipefail
+          ./node_modules/.bin/firebase deploy --only hosting \
+            --project "${FIREBASE_PROJECT}" \
+            --non-interactive
