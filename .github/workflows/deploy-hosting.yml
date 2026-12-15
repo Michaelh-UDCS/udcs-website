@@ -1,0 +1,84 @@
+# Manual-only Firebase Hosting deploy.
+# Does NOT run on push to master — Michael approves visible changes before live.
+name: Deploy hosting
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Deploy target
+        required: true
+        type: choice
+        options:
+          - preview
+          - production
+        default: preview
+      preview_channel:
+        description: Preview channel id (used when target=preview)
+        required: false
+        type: string
+        default: pr-preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firebase-hosting-${{ github.event.inputs.target }}-${{ github.event.inputs.preview_channel || 'live' }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: Authenticate Firebase CLI
+        env:
+          FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          set -euo pipefail
+          if [ -n "${FIREBASE_SERVICE_ACCOUNT:-}" ]; then
+            printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "${RUNNER_TEMP}/firebase-sa.json"
+            echo "GOOGLE_APPLICATION_CREDENTIALS=${RUNNER_TEMP}/firebase-sa.json" >> "$GITHUB_ENV"
+            echo "Using FIREBASE_SERVICE_ACCOUNT (preferred)."
+          elif [ -n "${FIREBASE_TOKEN:-}" ]; then
+            echo "FIREBASE_TOKEN=${FIREBASE_TOKEN}" >> "$GITHUB_ENV"
+            echo "Using FIREBASE_TOKEN (login:ci fallback)."
+          else
+            echo "::error::Neither FIREBASE_SERVICE_ACCOUNT nor FIREBASE_TOKEN is set. Add one under Settings → Secrets → Actions."
+            exit 1
+          fi
+
+      - name: Deploy preview channel
+        if: github.event.inputs.target == 'preview'
+        run: |
+          set -euo pipefail
+          CHANNEL="${{ github.event.inputs.preview_channel }}"
+          if [ -z "$CHANNEL" ]; then
+            echo "::error::preview_channel is required when target=preview"
+            exit 1
+          fi
+          npx -y firebase-tools@latest hosting:channel:deploy "$CHANNEL" \
+            --project universal-dynamic-website \
+            --expires 7d
+
+      - name: Deploy production (live)
+        if: github.event.inputs.target == 'production'
+        run: |
+          set -euo pipefail
+          npx -y firebase-tools@latest deploy --only hosting \
+            --project universal-dynamic-website
